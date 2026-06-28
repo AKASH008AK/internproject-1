@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Theme Toggle Anti-Flash Script -->
+    <script>
+        (function() {
+            const savedTheme = localStorage.getItem("theme");
+            const systemTheme = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+            document.documentElement.setAttribute("data-theme", savedTheme || systemTheme);
+        })();
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio & Case Studies | LEE Tech Leap Solutions</title>
+    <meta name="description" content="Explore our portfolio of successful digital marketing campaigns, custom website developments, and branding projects.">
+    
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="assets/images/logo.png" type="image/png">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- CSS Libraries -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    
+    <!-- Custom Style -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- Back to Top / Floating Buttons -->
+    <div class="floating-actions">
+        <a href="https://wa.me/919962002214" class="float-btn whatsapp" target="_blank" aria-label="Contact us on WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="tel:9962002214" class="float-btn call" aria-label="Call us now">
+            <i class="fas fa-phone-alt"></i>
+        </a>
+        <button id="backToTop" class="float-btn back-to-top" aria-label="Back to Top">
+            <i class="fas fa-arrow-up"></i>
+        </button>
+    </div>
+
+    <!-- Navigation Bar -->
+    <header class="navbar-header" id="navbar">
+        <div class="container navbar-container">
+            <a href="index.html" class="logo-brand">
+                <img src="assets/images/logo.png" alt="LEE Tech Leap Solutions Logo" class="nav-logo">
+                <span class="brand-text">LEE TECH LEAP<span class="sub-brand">SOLUTIONS</span></span>
+            </a>
+            
+                        <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                    <li><a href="portfolio.html" class="nav-link active">Portfolio</a></li>
+                    <li><a href="blog.html" class="nav-link">Blog</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="themeToggleBtn" class="theme-toggle-btn" aria-label="Toggle Theme">
+                    <i class="fas fa-moon dark-icon"></i>
+                    <i class="fas fa-sun light-icon"></i>
+                </button>
+                <a href="contact.html" class="btn btn-outline nav-cta">Book Consultation</a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Case Studies & Work</h1>
+            <div class="breadcrumbs">
+                <a href="index.html">Home</a>
+                <span class="separator">/</span>
+                <span class="current">Portfolio</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Gallery Section -->
+    <section class="portfolio-section section-padding">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <span class="section-subtitle">Our Work</span>
+                <h2 class="section-title">Measurable Outcomes We Delivered</h2>
+                <div class="title-bar"></div>
+                <p class="section-description max-w-2xl mx-auto">
+                    We deliver customized digital strategies designed to fit your target market, maximize conversions, and generate high-yield ROI.
+                </p>
+            </div>
+            
+            <!-- Category Tabs -->
+            <div class="portfolio-filter-tabs" data-aos="fade-up" data-aos-delay="100">
+                <button class="filter-tab active" data-filter="all">All Projects</button>
+                <button class="filter-tab" data-filter="seo">SEO</button>
+                <button class="filter-tab" data-filter="branding">Branding</button>
+                <button class="filter-tab" data-filter="advertising">Advertising</button>
+                <button class="filter-tab" data-filter="social">Social Media</button>
+                <button class="filter-tab" data-filter="web">Web Dev</button>
+            </div>
+            
+            <!-- Grid -->
+            <div class="portfolio-grid" id="portfolioGrid" style="margin-top: 50px;">
+                
+                <!-- Project 1 (SEO) -->
+                <div class="portfolio-card glass-card" data-category="seo" data-aos="fade-up" data-aos-delay="50">
+                    <div class="portfolio-img-wrapper">
+                        <svg viewBox="0 0 400 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="400" height="250" fill="#020B2D"/>
+                            <path d="M50 200 L120 150 L200 170 L280 100 L350 70" stroke="#0099FF" stroke-width="4" stroke-linecap="round"/>
+                            <circle cx="350" cy="70" r="8" fill="#9DFF00"/>
+                            <text x="30" y="50" fill="#ffffff" font-family="Outfit" font-size="18" font-weight="bold">SEO Growth Case Study</text>
+                            <text x="30" y="80" fill="#00D9FF" font-family="Plus Jakarta Sans" font-size="14">+140% Search Traffic</text>
+                        </svg>
+                    </div>
+                    <div class="portfolio-info">
+                        <span class="portfolio-cat">Search Engine Optimization</span>
+                        <h3 class="portfolio-title">E-Commerce Search Traffic Scaling</h3>
+                        <p class="portfolio-desc">Boosted search rankings for high-intent queries, leading to 140% traffic growth in 6 months.</p>
+                        <a href="contact.html" class="portfolio-link">Book Free Consultation <i class="fas fa-chevron-right"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Project 2 (Web Dev) -->
+                <div class="portfolio-card glass-card" data-category="web" data-aos="fade-up" data-aos-delay="100">
+                    <div class="portfolio-img-wrapper">
+                        <svg viewBox="0 0 400 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="400" height="250" fill="#020B2D"/>
+                            <rect x="80" y="60" width="240" height="130" rx="6" fill="#031145" stroke="#00D9FF" stroke-width="2"/>
+                            <circle cx="100" cy="75" r="4" fill="#ff4b4b"/>
+                            <circle cx="110" cy="75" r="4" fill="#ffb800"/>
+                            <circle cx="120" cy="75" r="4" fill="#00e575"/>
+                            <text x="140" y="130" fill="#ffffff" font-family="Outfit" font-size="18" font-weight="bold">Web Platform</text>
+                            <text x="140" y="155" fill="#9DFF00" font-family="Plus Jakarta Sans" font-size="14">3.2x Conversion Rate</text>
+                        </svg>
+                    </div>
+                    <div class="portfolio-info">
+                        <span class="portfolio-cat">Web Development</span>
+                        <h3 class="portfolio-title">Corporate Portal Redevelopment</h3>
+                        <p class="portfolio-desc">Created a custom WebApp featuring fast loading and conversion layouts that increased sign-ups by 3x.</p>
+                        <a href="contact.html" class="portfolio-link">Book Free Consultation <i class="fas fa-chevron-right"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Project 3 (Advertising) -->
+                <div class="portfolio-card glass-card" data-category="advertising" data-aos="fade-up" data-aos-delay="150">
+                    <div class="portfolio-img-wrapper">
+                        <svg viewBox="0 0 400 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="400" height="250" fill="#020B2D"/>
+                            <circle cx="200" cy="125" r="50" fill="none" stroke="#0099FF" stroke-width="3"/>
+                            <circle cx="200" cy="125" r="30" fill="none" stroke="#9DFF00" stroke-width="2"/>
+                            <line x1="200" y1="50" x2="200" y2="200" stroke="#00D9FF" stroke-dasharray="4 4"/>
+                            <text x="30" y="50" fill="#ffffff" font-family="Outfit" font-size="18" font-weight="bold">Google Ads ROI</text>
+                            <text x="30" y="80" fill="#9DFF00" font-family="Plus Jakarta Sans" font-size="14">5.8x Ad Spend Return</text>
+                        </svg>
+                    </div>
+                    <div class="portfolio-info">
+                        <span class="portfolio-cat">Advertising (PPC)</span>
+                        <h3 class="portfolio-title">Real Estate Lead Gen Campaign</h3>
+                        <p class="portfolio-desc">Optimized landing pages and ad spend allocation on Google Ads to lower price per acquisition by 45%.</p>
+                        <a href="contact.html" class="portfolio-link">Book Free Consultation <i class="fas fa-chevron-right"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Project 4 (Branding) -->
+                <div class="portfolio-card glass-card" data-category="branding" data-aos="fade-up" data-aos-delay="200">
+                    <div class="portfolio-img-wrapper">
+                        <svg viewBox="0 0 400 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="400" height="250" fill="#020B2D"/>
+                            <text x="130" y="120" fill="#ffffff" font-family="Outfit" font-size="36" font-weight="800">LOGO BRAND</text>
+                            <rect x="130" y="135" width="140" height="4" fill="#00D9FF" />
+                            <text x="30" y="50" fill="#0099FF" font-family="Plus Jakarta Sans" font-size="14">Brand Re-identity</text>
+                        </svg>
+                    </div>
+                    <div class="portfolio-info">
+                        <span class="portfolio-cat">Branding</span>
+                        <h3 class="portfolio-title">Fintech Brand Identity Matrix</h3>
+                        <p class="portfolio-desc">Redesigned design assets, logo, color schemas, and style books to represent financial credibility.</p>
+                        <a href="contact.html" class="portfolio-link">Book Free Consultation <i class="fas fa-chevron-right"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Project 5 (Social Media) -->
+                <div class="portfolio-card glass-card" data-category="social" data-aos="fade-up" data-aos-delay="250">
+                    <div class="portfolio-img-wrapper">
+                        <svg viewBox="0 0 400 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="400" height="250" fill="#020B2D"/>
+                            <path d="M80 180 C 130 100, 200 210, 270 120 C 310 170, 330 90, 360 80" fill="none" stroke="#9DFF00" stroke-width="4"/>
+                            <circle cx="360" cy="80" r="6" fill="#0099FF"/>
+                            <text x="30" y="50" fill="#ffffff" font-family="Outfit" font-size="18" font-weight="bold">Social Engagement</text>
+                            <text x="30" y="80" fill="#00D9FF" font-family="Plus Jakarta Sans" font-size="14">+300% Organic Reach</text>
+                        </svg>
+                    </div>
+                    <div class="portfolio-info">
+                        <span class="portfolio-cat">Social Media Marketing</span>
+                        <h3 class="portfolio-title">FMCG Social Launch Strategy</h3>
+                        <p class="portfolio-desc">Generated viral campaign guidelines and visual content to scale community follower reach.</p>
+                        <a href="contact.html" class="portfolio-link">Book Free Consultation <i class="fas fa-chevron-right"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Project 6 (Web Dev & Lead Gen) -->
+                <div class="portfolio-card glass-card" data-category="web" data-aos="fade-up" data-aos-delay="300">
+                    <div class="portfolio-img-wrapper">
+                        <svg viewBox="0 0 400 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="400" height="250" fill="#020B2D"/>
+                            <rect x="120" y="70" width="160" height="110" rx="4" fill="#031145" stroke="#9DFF00" stroke-width="2"/>
+                            <circle cx="200" cy="125" r="20" fill="url(#cyanLime)"/>
+                            <text x="140" y="110" fill="#ffffff" font-family="Outfit" font-size="16" font-weight="bold">SaaS Funnel</text>
+                            <text x="140" y="145" fill="#00D9FF" font-family="Plus Jakarta Sans" font-size="13">+220% Signups</text>
+                        </svg>
+                    </div>
+                    <div class="portfolio-info">
+                        <span class="portfolio-cat">Web Development</span>
+                        <h3 class="portfolio-title">SaaS Funnel & Web App Integration</h3>
+                        <p class="portfolio-desc">Developed high-speed loading landing page funnels connected to ActiveCampaign, driving 220% growth.</p>
+                        <a href="contact.html" class="portfolio-link">Book Free Consultation <i class="fas fa-chevron-right"></i></a>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact CTA Section -->
+    <section class="cta-banner section-padding bg-dark-gradient text-center" style="border-top: 1px solid rgba(0, 217, 255, 0.08);">
+        <div class="container" data-aos="zoom-in">
+            <h2 class="section-title">Ready to Create the Next Success Story?</h2>
+            <p class="section-description max-w-2xl mx-auto" style="margin-bottom: 30px;">
+                Connect with our marketing consultants to build a data-aligned proposal for your target market.
+            </p>
+            <a href="contact.html" class="btn btn-primary">Start a Collaboration</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-top">
+            <div class="footer-col brand-col">
+                <a href="index.html" class="logo-brand">
+                    <img src="assets/images/logo.png" alt="LEE Tech Leap Solutions" class="footer-logo">
+                    <span class="brand-text">LEE TECH LEAP<span class="sub-brand">SOLUTIONS</span></span>
+                </a>
+                <p class="footer-desc">
+                    Accelerating your corporate potential with premium digital marketing architectures.
+                </p>
+                <div class="footer-motto">
+                    <span>Innovate</span> • <span>Develop</span> • <span>Succeed</span>
+                </div>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col links-col">
+                <h4 class="footer-title">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Our Services</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="index.html">Portfolio</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col services-col">
+                <h4 class="footer-title">Services</h4>
+                <ul class="footer-links">
+                    <li><a href="seo.html">Search Engine Optimization</a></li>
+                    <li><a href="social-media-marketing.html">Social Media Marketing</a></li>
+                    <li><a href="google-ads.html">Google Ads & PPC</a></li>
+                    <li><a href="web-development.html">Website Development</a></li>
+                    <li><a href="lead-generation.html">Lead Generation Solutions</a></li>
+                    <li><a href="branding.html">Branding & Reputation</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col contact-col">
+                <h4 class="footer-title">Contact Info</h4>
+                <p class="footer-contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <a href="mailto:leetechleap@gmail.com">leetechleap@gmail.com</a>
+                </p>
+                <p class="footer-contact-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <a href="tel:9962002214">+91 9962002214</a>
+                </p>
+                <p class="footer-contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>431, Poonamallee High Road, Chennai - 600030</span>
+                </p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p class="copyright-text">&copy; 2026 LEE Tech Leap Solutions. All Rights Reserved. | Designed with <i class="fas fa-heart text-danger"></i> for Netlify.</p>
+                <p class="tagline-text">"Smart Solutions. Stronger Futures."</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    
+    <!-- Custom JS Scripts -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

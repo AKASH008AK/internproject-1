@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Theme Toggle Anti-Flash Script -->
+    <script>
+        (function() {
+            const savedTheme = localStorage.getItem("theme");
+            const systemTheme = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+            document.documentElement.setAttribute("data-theme", savedTheme || systemTheme);
+        })();
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Email Marketing | LEE Tech Leap Solutions</title>
+    <meta name="description" content="Nurture leads and drive recurring sales with customized responsive newsletters, welcome flows, and list segmentation.">
+    
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="assets/images/logo.png" type="image/png">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- CSS Libraries -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    
+    <!-- Custom Style -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- Back to Top / Floating Buttons -->
+    <div class="floating-actions">
+        <a href="https://wa.me/919962002214" class="float-btn whatsapp" target="_blank" aria-label="Contact us on WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="tel:9962002214" class="float-btn call" aria-label="Call us now">
+            <i class="fas fa-phone-alt"></i>
+        </a>
+        <button id="backToTop" class="float-btn back-to-top" aria-label="Back to Top">
+            <i class="fas fa-arrow-up"></i>
+        </button>
+    </div>
+
+    <!-- Navigation Bar -->
+    <header class="navbar-header" id="navbar">
+        <div class="container navbar-container">
+            <a href="index.html" class="logo-brand">
+                <img src="assets/images/logo.png" alt="LEE Tech Leap Solutions Logo" class="nav-logo">
+                <span class="brand-text">LEE TECH LEAP<span class="sub-brand">SOLUTIONS</span></span>
+            </a>
+            
+                        <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="services.html" class="nav-link active">Services</a></li>
+                    <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                    <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                    <li><a href="blog.html" class="nav-link">Blog</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="themeToggleBtn" class="theme-toggle-btn" aria-label="Toggle Theme">
+                    <i class="fas fa-moon dark-icon"></i>
+                    <i class="fas fa-sun light-icon"></i>
+                </button>
+                <a href="contact.html" class="btn btn-outline nav-cta">Book Consultation</a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Email Marketing</h1>
+            <div class="breadcrumbs">
+                <a href="index.html">Home</a>
+                <span class="separator">/</span>
+                <span class="current">Services / Email-Marketing</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Service Details -->
+    <section class="service-details section-padding">
+        <div class="container">
+            <div class="service-details-grid">
+                <div class="detail-content" data-aos="fade-right">
+                    <span class="section-subtitle">Lead Nurturing</span>
+                    <h3>High-Converting Email Sequences & Structured List Segments</h3>
+                    <p class="detail-text">
+                        Email marketing retains the highest ROI of all digital channels. We build responsive newsletter templates, structure automated welcome and capturing sequences, and set segment protocols. We help your business consistently drive repeat organic sales from your existing lead lists.
+                    </p>
+                    <p class="detail-text">
+                        We perform domain audits to handle spam filters, split-test email subject lines, and design visual content layouts to optimize your click-through rates.
+                    </p>
+                    
+                    <h3>Key Strategic Benefits</h3>
+                    <ul class="benefits-list">
+                        <li><i class="fas fa-check-circle"></i> <strong>High Retention</strong>: Drive recurring orders from customers who already trust you.</li>
+                        <li><i class="fas fa-check-circle"></i> <strong>Spam Protection</strong>: Specialized domain record audits (.SPF, .DKIM) to maximize inbox delivery.</li>
+                        <li><i class="fas fa-check-circle"></i> <strong>Structured Segmentation</strong>: Target user subsets based on purchase history or actions.</li>
+                    </ul>
+                </div>
+                
+                <div class="detail-sidebar" data-aos="fade-left">
+                    <div class="sidebar-box glass-card">
+                        <h3>Industries Served</h3>
+                        <div class="industries-list">
+                            <div class="industry-item">E-Commerce</div>
+                            <div class="industry-item">B2B SaaS</div>
+                            <div class="industry-item">Retail Stores</div>
+                            <div class="industry-item">Consulting</div>
+                            <div class="industry-item">Online Training</div>
+                            <div class="industry-item">Real Estate</div>
+                        </div>
+                    </div>
+                    
+                    <div class="sidebar-box glass-card">
+                        <h3>Our Email Blueprint</h3>
+                        <ul class="benefits-list" style="margin: 0; gap: 12px;">
+                            <li><i class="fas fa-shield-alt"></i> 1. Deliverability & DNS Audits</li>
+                            <li><i class="fas fa-users-cog"></i> 2. List Segmentation Setup</li>
+                            <li><i class="fas fa-mail-bulk"></i> 3. Sequence & Copywriting</li>
+                            <li><i class="fas fa-chart-area"></i> 4. Performance Reporting</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Container -->
+    <section class="pricing-section section-padding bg-dark-gradient" style="border-top: 1px solid rgba(0, 217, 255, 0.08);">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <span class="section-subtitle">Plans & Rates</span>
+                <h2 class="section-title">Email Marketing Packages</h2>
+                <div class="title-bar"></div>
+            </div>
+            
+            <div class="pricing-grid" id="servicePricingContainer" data-service-key="emailMarketing">
+                <!-- Loaded dynamically by main.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section section-padding">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <span class="section-subtitle">FAQ</span>
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <div class="title-bar"></div>
+            </div>
+            
+            <div class="faq-accordion-wrapper" data-aos="fade-up" data-aos-delay="200" style="max-width: 800px; margin: 40px auto 0;">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Which email platforms do you recommend?</span>
+                        <span class="faq-icon-arrow"><i class="fas fa-chevron-down"></i></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We work with leading industry systems including Mailchimp, Klaviyo, ActiveCampaign, and Sendinblue (Brevo) depending on your list size and e-commerce integrations.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>How do you handle subscriber list sizes?</span>
+                        <span class="faq-icon-arrow"><i class="fas fa-chevron-down"></i></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Our structures handle list scales from a few hundred local corporate contacts up to enterprise lists of 100,000+ addresses, adjusting campaigns to match platform limits.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What is spam-trigger checking?</span>
+                        <span class="faq-icon-arrow"><i class="fas fa-chevron-down"></i></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>We analyze email headers, subject lines, and body copy against common algorithm filters to identify words or styles that might redirect your email to the spam folder, ensuring max delivery.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact CTA Section -->
+    <section class="cta-banner section-padding bg-dark-gradient text-center" style="border-top: 1px solid rgba(0, 217, 255, 0.08);">
+        <div class="container" data-aos="zoom-in">
+            <h2 class="section-title">Ready to Capture Customer Retention?</h2>
+            <p class="section-description max-w-2xl mx-auto" style="margin-bottom: 30px;">
+                Connect with our email marketing copywriters to draft welcome sequence flows and campaign calendars.
+            </p>
+            <a href="contact.html" class="btn btn-primary">Schedule Email Consultation</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-top">
+            <div class="footer-col brand-col">
+                <a href="index.html" class="logo-brand">
+                    <img src="assets/images/logo.png" alt="LEE Tech Leap Solutions" class="footer-logo">
+                    <span class="brand-text">LEE TECH LEAP<span class="sub-brand">SOLUTIONS</span></span>
+                </a>
+                <p class="footer-desc">
+                    Accelerating your corporate potential with premium digital marketing architectures.
+                </p>
+                <div class="footer-motto">
+                    <span>Innovate</span> • <span>Develop</span> • <span>Succeed</span>
+                </div>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col links-col">
+                <h4 class="footer-title">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="index.html">Our Services</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col services-col">
+                <h4 class="footer-title">Services</h4>
+                <ul class="footer-links">
+                    <li><a href="seo.html">Search Engine Optimization</a></li>
+                    <li><a href="social-media-marketing.html">Social Media Marketing</a></li>
+                    <li><a href="google-ads.html">Google Ads & PPC</a></li>
+                    <li><a href="web-development.html">Website Development</a></li>
+                    <li><a href="lead-generation.html">Lead Generation Solutions</a></li>
+                    <li><a href="branding.html">Branding & Reputation</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col contact-col">
+                <h4 class="footer-title">Contact Info</h4>
+                <p class="footer-contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <a href="mailto:leetechleap@gmail.com">leetechleap@gmail.com</a>
+                </p>
+                <p class="footer-contact-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <a href="tel:9962002214">+91 9962002214</a>
+                </p>
+                <p class="footer-contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>431, Poonamallee High Road, Chennai - 600030</span>
+                </p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p class="copyright-text">&copy; 2026 LEE Tech Leap Solutions. All Rights Reserved. | Designed with <i class="fas fa-heart text-danger"></i> for Netlify.</p>
+                <p class="tagline-text">"Smart Solutions. Stronger Futures."</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    
+    <!-- Custom JS Scripts -->
+    <script src="assets/js/pricing.js"></script>
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

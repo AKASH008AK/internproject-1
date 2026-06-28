@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Theme Toggle Anti-Flash Script -->
+    <script>
+        (function() {
+            const savedTheme = localStorage.getItem("theme");
+            const systemTheme = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+            document.documentElement.setAttribute("data-theme", savedTheme || systemTheme);
+        })();
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog & Insights | LEE Tech Leap Solutions</title>
+    <meta name="description" content="Read expert tips and insights on search engine optimization, Google Ads PPC management, website design trends, and social media growth strategies.">
+    
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="assets/images/logo.png" type="image/png">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- CSS Libraries -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    
+    <!-- Custom Style -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- Back to Top / Floating Buttons -->
+    <div class="floating-actions">
+        <a href="https://wa.me/919962002214" class="float-btn whatsapp" target="_blank" aria-label="Contact us on WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="tel:9962002214" class="float-btn call" aria-label="Call us now">
+            <i class="fas fa-phone-alt"></i>
+        </a>
+        <button id="backToTop" class="float-btn back-to-top" aria-label="Back to Top">
+            <i class="fas fa-arrow-up"></i>
+        </button>
+    </div>
+
+    <!-- Navigation Bar -->
+    <header class="navbar-header" id="navbar">
+        <div class="container navbar-container">
+            <a href="index.html" class="logo-brand">
+                <img src="assets/images/logo.png" alt="LEE Tech Leap Solutions Logo" class="nav-logo">
+                <span class="brand-text">LEE TECH LEAP<span class="sub-brand">SOLUTIONS</span></span>
+            </a>
+            
+                        <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                    <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                    <li><a href="blog.html" class="nav-link active">Blog</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="themeToggleBtn" class="theme-toggle-btn" aria-label="Toggle Theme">
+                    <i class="fas fa-moon dark-icon"></i>
+                    <i class="fas fa-sun light-icon"></i>
+                </button>
+                <a href="contact.html" class="btn btn-outline nav-cta">Book Consultation</a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Blog & Insights</h1>
+            <div class="breadcrumbs">
+                <a href="index.html">Home</a>
+                <span class="separator">/</span>
+                <span class="current">Blog</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Grid Section -->
+    <section class="blog-section section-padding">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <span class="section-subtitle">Insights</span>
+                <h2 class="section-title">Latest Digital Marketing Articles</h2>
+                <div class="title-bar"></div>
+                <p class="section-description max-w-2xl mx-auto">
+                    Stay updated with the latest changes in search engines algorithms, pay-per-click bidding hacks, and brand design guidelines.
+                </p>
+            </div>
+            
+            <div class="blog-grid" style="margin-top: 50px;">
+                
+                <!-- Blog 1 -->
+                <div class="blog-card glass-card" data-aos="fade-up" data-aos-delay="50">
+                    <div class="blog-img-wrapper">
+                        <svg viewBox="0 0 400 225" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="400" height="225" fill="#020B2D"/>
+                            <path d="M50 180 C 130 110, 200 190, 270 90 C 310 130, 330 60, 350 50" stroke="#00D9FF" stroke-width="4"/>
+                            <circle cx="350" cy="50" r="6" fill="#9DFF00"/>
+                            <text x="30" y="40" fill="#ffffff" font-family="Outfit" font-size="16" font-weight="bold">SEO Trends 2026</text>
+                        </svg>
+                    </div>
+                    <div class="blog-card-content">
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> June 15, 2026</span>
+                            <span><i class="far fa-user"></i> Priyanka Sen</span>
+                        </div>
+                        <h3 class="blog-title">SEO Trends: How to Dominate Search Engine Rankings</h3>
+                        <p class="blog-excerpt">Discover how GMB map placements, technical crawl speed, and semantic voice search questions impact rankings this year.</p>
+                        <a href="contact.html" class="blog-btn">Read Full Article <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Blog 2 -->
+                <div class="blog-card glass-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="blog-img-wrapper">
+                        <svg viewBox="0 0 400 225" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="400" height="225" fill="#020B2D"/>
+                            <circle cx="200" cy="112" r="45" fill="none" stroke="#0099FF" stroke-width="3"/>
+                            <circle cx="200" cy="112" r="25" fill="none" stroke="#9DFF00" stroke-width="2"/>
+                            <line x1="200" y1="40" x2="200" y2="185" stroke="#00D9FF" stroke-dasharray="4 4"/>
+                            <text x="30" y="40" fill="#ffffff" font-family="Outfit" font-size="16" font-weight="bold">PPC Bidding Secrets</text>
+                        </svg>
+                    </div>
+                    <div class="blog-card-content">
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> June 18, 2026</span>
+                            <span><i class="far fa-user"></i> Suresh Kumar</span>
+                        </div>
+                        <h3 class="blog-title">Google Ads Bidding Secrets to Lower Cost Per Lead</h3>
+                        <p class="blog-excerpt">Step-by-step strategies to configure negative keyword lists and use target conversion bidding to stop wasting ad spend.</p>
+                        <a href="contact.html" class="blog-btn">Read Full Article <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Blog 3 -->
+                <div class="blog-card glass-card" data-aos="fade-up" data-aos-delay="150">
+                    <div class="blog-img-wrapper">
+                        <svg viewBox="0 0 400 225" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="400" height="225" fill="#020B2D"/>
+                            <rect x="140" y="52" width="120" height="120" rx="10" fill="#031145" stroke="#00D9FF" stroke-width="2"/>
+                            <path d="M190 92 L230 112 L190 132 Z" fill="#9DFF00"/>
+                            <text x="30" y="40" fill="#ffffff" font-family="Outfit" font-size="16" font-weight="bold">Reels Engagement</text>
+                        </svg>
+                    </div>
+                    <div class="blog-card-content">
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> June 22, 2026</span>
+                            <span><i class="far fa-user"></i> Karthik Raja</span>
+                        </div>
+                        <h3 class="blog-title">Leveraging Reels to Build Social Communities</h3>
+                        <p class="blog-excerpt">How small businesses can utilize short-format videos and comment automation setups to capture organic social leads.</p>
+                        <a href="contact.html" class="blog-btn">Read Full Article <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Blog 4 -->
+                <div class="blog-card glass-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="blog-img-wrapper">
+                        <svg viewBox="0 0 400 225" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="400" height="225" fill="#020B2D"/>
+                            <circle cx="200" cy="112" r="30" fill="none" stroke="#9DFF00" stroke-width="3"/>
+                            <path d="M170 112 L230 112 M200 82 L200 142" stroke="#0099FF" stroke-width="2"/>
+                            <text x="30" y="40" fill="#ffffff" font-family="Outfit" font-size="16" font-weight="bold">Web Speed & Sales</text>
+                        </svg>
+                    </div>
+                    <div class="blog-card-content">
+                        <div class="blog-meta">
+                            <span><i class="far fa-calendar"></i> June 25, 2026</span>
+                            <span><i class="far fa-user"></i> Priyanka Sen</span>
+                        </div>
+                        <h3 class="blog-title">Why Website Speed Directly Impacts Conversions</h3>
+                        <p class="blog-excerpt">Learn how a single second delay in page load time can reduce conversions by 20% and trigger google ranking drops.</p>
+                        <a href="contact.html" class="blog-btn">Read Full Article <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact CTA Section -->
+    <section class="cta-banner section-padding bg-dark-gradient text-center" style="border-top: 1px solid rgba(0, 217, 255, 0.08);">
+        <div class="container" data-aos="zoom-in">
+            <h2 class="section-title">Want Actionable Insights for Your Niche?</h2>
+            <p class="section-description max-w-2xl mx-auto" style="margin-bottom: 30px;">
+                Subscribe to our newsletter to receive weekly summaries of changes in search rankings and digital marketing bids.
+            </p>
+            <a href="contact.html" class="btn btn-primary">Schedule Strategy Session</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-top">
+            <div class="footer-col brand-col">
+                <a href="index.html" class="logo-brand">
+                    <img src="assets/images/logo.png" alt="LEE Tech Leap Solutions" class="footer-logo">
+                    <span class="brand-text">LEE TECH LEAP<span class="sub-brand">SOLUTIONS</span></span>
+                </a>
+                <p class="footer-desc">
+                    Accelerating your corporate potential with premium digital marketing architectures.
+                </p>
+                <div class="footer-motto">
+                    <span>Innovate</span> • <span>Develop</span> • <span>Succeed</span>
+                </div>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col links-col">
+                <h4 class="footer-title">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Our Services</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="index.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col services-col">
+                <h4 class="footer-title">Services</h4>
+                <ul class="footer-links">
+                    <li><a href="seo.html">Search Engine Optimization</a></li>
+                    <li><a href="social-media-marketing.html">Social Media Marketing</a></li>
+                    <li><a href="google-ads.html">Google Ads & PPC</a></li>
+                    <li><a href="web-development.html">Website Development</a></li>
+                    <li><a href="lead-generation.html">Lead Generation Solutions</a></li>
+                    <li><a href="branding.html">Branding & Reputation</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col contact-col">
+                <h4 class="footer-title">Contact Info</h4>
+                <p class="footer-contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <a href="mailto:leetechleap@gmail.com">leetechleap@gmail.com</a>
+                </p>
+                <p class="footer-contact-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <a href="tel:9962002214">+91 9962002214</a>
+                </p>
+                <p class="footer-contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>431, Poonamallee High Road, Chennai - 600030</span>
+                </p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p class="copyright-text">&copy; 2026 LEE Tech Leap Solutions. All Rights Reserved. | Designed with <i class="fas fa-heart text-danger"></i> for Netlify.</p>
+                <p class="tagline-text">"Smart Solutions. Stronger Futures."</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    
+    <!-- Custom JS Scripts -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

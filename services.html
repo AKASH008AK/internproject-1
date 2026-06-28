@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Theme Toggle Anti-Flash Script -->
+    <script>
+        (function() {
+            const savedTheme = localStorage.getItem("theme");
+            const systemTheme = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+            document.documentElement.setAttribute("data-theme", savedTheme || systemTheme);
+        })();
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | LEE Tech Leap Solutions</title>
+    <meta name="description" content="Explore our results-driven digital marketing services including SEO, SMM, Google Ads, Web Development, Lead Generation, Branding, Content Marketing, and Analytics.">
+    
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="assets/images/logo.png" type="image/png">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- CSS Libraries -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    
+    <!-- Custom Style -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- Back to Top / Floating Buttons -->
+    <div class="floating-actions">
+        <a href="https://wa.me/919962002214" class="float-btn whatsapp" target="_blank" aria-label="Contact us on WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="tel:9962002214" class="float-btn call" aria-label="Call us now">
+            <i class="fas fa-phone-alt"></i>
+        </a>
+        <button id="backToTop" class="float-btn back-to-top" aria-label="Back to Top">
+            <i class="fas fa-arrow-up"></i>
+        </button>
+    </div>
+
+    <!-- Navigation Bar -->
+    <header class="navbar-header" id="navbar">
+        <div class="container navbar-container">
+            <a href="index.html" class="logo-brand">
+                <img src="assets/images/logo.png" alt="LEE Tech Leap Solutions Logo" class="nav-logo">
+                <span class="brand-text">LEE TECH LEAP<span class="sub-brand">SOLUTIONS</span></span>
+            </a>
+            
+                        <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="services.html" class="nav-link active">Services</a></li>
+                    <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                    <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                    <li><a href="blog.html" class="nav-link">Blog</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="themeToggleBtn" class="theme-toggle-btn" aria-label="Toggle Theme">
+                    <i class="fas fa-moon dark-icon"></i>
+                    <i class="fas fa-sun light-icon"></i>
+                </button>
+                <a href="contact.html" class="btn btn-outline nav-cta">Book Consultation</a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Specialized Services</h1>
+            <div class="breadcrumbs">
+                <a href="index.html">Home</a>
+                <span class="separator">/</span>
+                <span class="current">Services</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Hub Section -->
+    <section class="services-hub section-padding">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <span class="section-subtitle">What We Do</span>
+                <h2 class="section-title">Centralized Agency Growth Channels</h2>
+                <div class="title-bar"></div>
+                <p class="section-description max-w-2xl mx-auto">
+                    We combine technical capabilities with strategic bidding to offer full-funnel digital marketing services that scale organic traffic, visibility, and net revenues.
+                </p>
+            </div>
+            
+            <div class="services-grid" style="grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 30px; margin-top: 50px;">
+                
+                <!-- 1. SEO -->
+                <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="50">
+                    <div class="service-icon"><i class="fas fa-search"></i></div>
+                    <h3 class="service-title">Search Engine Optimization</h3>
+                    <p class="service-description-text" style="margin-bottom: 20px;">Boost organic search visibility, fix technical crawls, and claim page 1 rankings for buyer intent queries.</p>
+                    <ul class="benefits-list" style="margin: 0 0 25px 0; gap: 8px;">
+                        <li><i class="fas fa-check-circle"></i> On-Page & Technical Audits</li>
+                        <li><i class="fas fa-check-circle"></i> Authority Backlinks Outreach</li>
+                        <li><i class="fas fa-check-circle"></i> Local GMB Optimization</li>
+                    </ul>
+                    <a href="seo.html" class="btn btn-secondary btn-block">Learn More <i class="fas fa-arrow-right icon-right"></i></a>
+                </div>
+
+                <!-- 2. SMM -->
+                <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon"><i class="fab fa-share-alt"></i></div>
+                    <h3 class="service-title">Social Media Marketing</h3>
+                    <p class="service-description-text" style="margin-bottom: 20px;">Build engaged communities, design custom Reels, and drive organic content interaction across social channels.</p>
+                    <ul class="benefits-list" style="margin: 0 0 25px 0; gap: 8px;">
+                        <li><i class="fas fa-check-circle"></i> Custom Content Calendar</li>
+                        <li><i class="fas fa-check-circle"></i> Reels & Creative Design</li>
+                        <li><i class="fas fa-check-circle"></i> Multi-platform Management</li>
+                    </ul>
+                    <a href="social-media-marketing.html" class="btn btn-secondary btn-block">Learn More <i class="fas fa-arrow-right icon-right"></i></a>
+                </div>
+
+                <!-- 3. SEM -->
+                <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="150">
+                    <div class="service-icon"><i class="fas fa-ad"></i></div>
+                    <h3 class="service-title">Search Engine Marketing</h3>
+                    <p class="service-description-text" style="margin-bottom: 20px;">Scale your immediate search footprint and drive high-intent visitors directly to landing pages.</p>
+                    <ul class="benefits-list" style="margin: 0 0 25px 0; gap: 8px;">
+                        <li><i class="fas fa-check-circle"></i> Intent Keyword Target bidding</li>
+                        <li><i class="fas fa-check-circle"></i> Competitor Bidding Hijack</li>
+                        <li><i class="fas fa-check-circle"></i> High CTR Copy Splits</li>
+                    </ul>
+                    <a href="search-engine-marketing.html" class="btn btn-secondary btn-block">Learn More <i class="fas fa-arrow-right icon-right"></i></a>
+                </div>
+
+                <!-- 4. Google Ads -->
+                <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon"><i class="fab fa-google"></i></div>
+                    <h3 class="service-title">Google Ads & PPC</h3>
+                    <p class="service-description-text" style="margin-bottom: 20px;">Launch conversion-optimized PPC bidding scripts to scale leads while lowering acquisition costs.</p>
+                    <ul class="benefits-list" style="margin: 0 0 25px 0; gap: 8px;">
+                        <li><i class="fas fa-check-circle"></i> Search & Display Campaigns</li>
+                        <li><i class="fas fa-check-circle"></i> Conversion Tracking Setup</li>
+                        <li><i class="fas fa-check-circle"></i> Remarketing Segments</li>
+                    </ul>
+                    <a href="google-ads.html" class="btn btn-secondary btn-block">Learn More <i class="fas fa-arrow-right icon-right"></i></a>
+                </div>
+
+                <!-- 5. Content Marketing -->
+                <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="250">
+                    <div class="service-icon"><i class="fas fa-pen-nib"></i></div>
+                    <h3 class="service-title">Content Marketing</h3>
+                    <p class="service-description-text" style="margin-bottom: 20px;">Establish market authority and secure backlinks with premium, SEO-optimized blog copy.</p>
+                    <ul class="benefits-list" style="margin: 0 0 25px 0; gap: 8px;">
+                        <li><i class="fas fa-check-circle"></i> Authority Blog Copywriting</li>
+                        <li><i class="fas fa-check-circle"></i> Topic Cluster Blueprints</li>
+                        <li><i class="fas fa-check-circle"></i> Video & Social Scripts</li>
+                    </ul>
+                    <a href="content-marketing.html" class="btn btn-secondary btn-block">Learn More <i class="fas fa-arrow-right icon-right"></i></a>
+                </div>
+
+                <!-- 6. Web Dev -->
+                <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-icon"><i class="fas fa-code"></i></div>
+                    <h3 class="service-title">Web Design & Development</h3>
+                    <p class="service-description-text" style="margin-bottom: 20px;">Develop custom, ultra-fast corporate websites optimized for search engine crawl indices and page conversions.</p>
+                    <ul class="benefits-list" style="margin: 0 0 25px 0; gap: 8px;">
+                        <li><i class="fas fa-check-circle"></i> Mobile Responsive Mockups</li>
+                        <li><i class="fas fa-check-circle"></i> Speed & Core Web Vitals</li>
+                        <li><i class="fas fa-check-circle"></i> CRM & WhatsApp APIs</li>
+                    </ul>
+                    <a href="web-development.html" class="btn btn-secondary btn-block">Learn More <i class="fas fa-arrow-right icon-right"></i></a>
+                </div>
+
+                <!-- 7. Lead Generation -->
+                <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="350">
+                    <div class="service-icon"><i class="fas fa-filter"></i></div>
+                    <h3 class="service-title">Lead Generation</h3>
+                    <p class="service-description-text" style="margin-bottom: 20px;">Design structured marketing funnels and capturing structures to gather high-intent phone and email requests.</p>
+                    <ul class="benefits-list" style="margin: 0 0 25px 0; gap: 8px;">
+                        <li><i class="fas fa-check-circle"></i> High Converting Funnels</li>
+                        <li><i class="fas fa-check-circle"></i> Lead Verification Pipelines</li>
+                        <li><i class="fas fa-check-circle"></i> Automated Autoresponders</li>
+                    </ul>
+                    <a href="lead-generation.html" class="btn btn-secondary btn-block">Learn More <i class="fas fa-arrow-right icon-right"></i></a>
+                </div>
+
+                <!-- 8. Branding -->
+                <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="service-icon"><i class="fas fa-palette"></i></div>
+                    <h3 class="service-title">Branding & Reputation</h3>
+                    <p class="service-description-text" style="margin-bottom: 20px;">Define premium logo concepts, color matrices, tone styles, and secure corporate brand integrity.</p>
+                    <ul class="benefits-list" style="margin: 0 0 25px 0; gap: 8px;">
+                        <li><i class="fas fa-check-circle"></i> Logo & Visual Guidelines</li>
+                        <li><i class="fas fa-check-circle"></i> Brand Tone Framework</li>
+                        <li><i class="fas fa-check-circle"></i> Social Templates Kit</li>
+                    </ul>
+                    <a href="branding.html" class="btn btn-secondary btn-block">Learn More <i class="fas fa-arrow-right icon-right"></i></a>
+                </div>
+
+                <!-- 9. Email Marketing -->
+                <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="450">
+                    <div class="service-icon"><i class="fas fa-envelope-open-text"></i></div>
+                    <h3 class="service-title">Email Marketing</h3>
+                    <p class="service-description-text" style="margin-bottom: 20px;">Nurture prospects and retain active users with responsive templates, welcome flows, and segmentation.</p>
+                    <ul class="benefits-list" style="margin: 0 0 25px 0; gap: 8px;">
+                        <li><i class="fas fa-check-circle"></i> Welcome & Capture Sequences</li>
+                        <li><i class="fas fa-check-circle"></i> Spam-Trigger Domain Auditing</li>
+                        <li><i class="fas fa-check-circle"></i> List Segmentations Setup</li>
+                    </ul>
+                    <a href="email-marketing.html" class="btn btn-secondary btn-block">Learn More <i class="fas fa-arrow-right icon-right"></i></a>
+                </div>
+
+                <!-- 10. Analytics -->
+                <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="service-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3 class="service-title">Analytics & Reporting</h3>
+                    <p class="service-description-text" style="margin-bottom: 20px;">Gain absolute clarity on channels, click distributions, conversions, and ad returns.</p>
+                    <ul class="benefits-list" style="margin: 0 0 25px 0; gap: 8px;">
+                        <li><i class="fas fa-check-circle"></i> Google Tag Manager Tuning</li>
+                        <li><i class="fas fa-check-circle"></i> Looker Studio Reports</li>
+                        <li><i class="fas fa-check-circle"></i> CLV Attribution Modeling</li>
+                    </ul>
+                    <a href="analytics.html" class="btn btn-secondary btn-block">Learn More <i class="fas fa-arrow-right icon-right"></i></a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-banner section-padding bg-dark-gradient text-center" style="border-top: 1px solid rgba(0, 217, 255, 0.08);">
+        <div class="container" data-aos="zoom-in">
+            <h2 class="section-title">Need a Custom Strategy?</h2>
+            <p class="section-description max-w-2xl mx-auto" style="margin-bottom: 30px;">
+                Speak with our strategic consultants to perform a competitor audit and build a customized digital blueprint.
+            </p>
+            <a href="contact.html" class="btn btn-primary">Book Free Proposal</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-top">
+            <div class="footer-col brand-col">
+                <a href="index.html" class="logo-brand">
+                    <img src="assets/images/logo.png" alt="LEE Tech Leap Solutions" class="footer-logo">
+                    <span class="brand-text">LEE TECH LEAP<span class="sub-brand">SOLUTIONS</span></span>
+                </a>
+                <p class="footer-desc">
+                    Accelerating your corporate potential with premium digital marketing architectures.
+                </p>
+                <div class="footer-motto">
+                    <span>Innovate</span> • <span>Develop</span> • <span>Succeed</span>
+                </div>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col links-col">
+                <h4 class="footer-title">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="index.html">Our Services</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col services-col">
+                <h4 class="footer-title">Services</h4>
+                <ul class="footer-links">
+                    <li><a href="seo.html">Search Engine Optimization</a></li>
+                    <li><a href="social-media-marketing.html">Social Media Marketing</a></li>
+                    <li><a href="google-ads.html">Google Ads & PPC</a></li>
+                    <li><a href="web-development.html">Website Development</a></li>
+                    <li><a href="lead-generation.html">Lead Generation Solutions</a></li>
+                    <li><a href="branding.html">Branding & Reputation</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col contact-col">
+                <h4 class="footer-title">Contact Info</h4>
+                <p class="footer-contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <a href="mailto:leetechleap@gmail.com">leetechleap@gmail.com</a>
+                </p>
+                <p class="footer-contact-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <a href="tel:9962002214">+91 9962002214</a>
+                </p>
+                <p class="footer-contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>431, Poonamallee High Road, Chennai - 600030</span>
+                </p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p class="copyright-text">&copy; 2026 LEE Tech Leap Solutions. All Rights Reserved. | Designed with <i class="fas fa-heart text-danger"></i> for Netlify.</p>
+                <p class="tagline-text">"Smart Solutions. Stronger Futures."</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    
+    <!-- Custom JS Script -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

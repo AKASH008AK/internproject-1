@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Theme Toggle Anti-Flash Script -->
+    <script>
+        (function() {
+            const savedTheme = localStorage.getItem("theme");
+            const systemTheme = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+            document.documentElement.setAttribute("data-theme", savedTheme || systemTheme);
+        })();
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | LEE Tech Leap Solutions</title>
+    <meta name="description" content="Learn about LEE Tech Leap Solutions, Chennai's premium growth-driven digital marketing agency. Our mission, vision, values, expert team, and journey.">
+    
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="assets/images/logo.png" type="image/png">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- CSS Libraries -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    
+    <!-- Custom Style -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- Back to Top / Floating Buttons -->
+    <div class="floating-actions">
+        <a href="https://wa.me/919962002214" class="float-btn whatsapp" target="_blank" aria-label="Contact us on WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="tel:9962002214" class="float-btn call" aria-label="Call us now">
+            <i class="fas fa-phone-alt"></i>
+        </a>
+        <button id="backToTop" class="float-btn back-to-top" aria-label="Back to Top">
+            <i class="fas fa-arrow-up"></i>
+        </button>
+    </div>
+
+    <!-- Navigation Bar -->
+    <header class="navbar-header" id="navbar">
+        <div class="container navbar-container">
+            <a href="index.html" class="logo-brand">
+                <img src="assets/images/logo.png" alt="LEE Tech Leap Solutions Logo" class="nav-logo">
+                <span class="brand-text">LEE TECH LEAP<span class="sub-brand">SOLUTIONS</span></span>
+            </a>
+            
+                        <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link active">About</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                    <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                    <li><a href="blog.html" class="nav-link">Blog</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="themeToggleBtn" class="theme-toggle-btn" aria-label="Toggle Theme">
+                    <i class="fas fa-moon dark-icon"></i>
+                    <i class="fas fa-sun light-icon"></i>
+                </button>
+                <a href="contact.html" class="btn btn-outline nav-cta">Book Consultation</a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>About Our Agency</h1>
+            <div class="breadcrumbs">
+                <a href="index.html">Home</a>
+                <span class="separator">/</span>
+                <span class="current">About Us</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Company Introduction Section -->
+    <section class="about-intro section-padding">
+        <div class="container">
+            <div class="service-details-grid">
+                <div class="detail-content" data-aos="fade-right">
+                    <span class="section-subtitle">LEE Tech Leap Solutions</span>
+                    <h3>Who We Are & What We Stand For</h3>
+                    <p class="detail-text">
+                        LEE Tech Leap Solutions is a result-driven, premium digital marketing agency committed to accelerating the growth of businesses across multiple industries. We work in synergy with our clients, deploying customized digital strategies that build strong brand identities, capture prospective customers, and convert leads into revenue.
+                    </p>
+                    <p class="detail-text">
+                        We believe that marketing is not about vanity impressions; it is about net margin outcomes. By combining cutting-edge technical architecture, search engine algorithms optimization, visual design systems, and data-driven ad bidding, we help your business take a significant "leap" over competitors.
+                    </p>
+                </div>
+                <div class="detail-sidebar" data-aos="fade-left">
+                    <div class="sidebar-box glass-card">
+                        <h3>Quick Agency Stats</h3>
+                        <ul class="benefits-list" style="margin: 20px 0 0 0;">
+                            <li><i class="fas fa-check-circle"></i> 100+ Projects Completed Successfully</li>
+                            <li><i class="fas fa-check-circle"></i> 50+ Retained Happy Corporate Clients</li>
+                            <li><i class="fas fa-check-circle"></i> 95% Year-Over-Year Client Retention</li>
+                            <li><i class="fas fa-check-circle"></i> 10+ Certified Marketing Experts</li>
+                            <li><i class="fas fa-check-circle"></i> 24/7 Proactive Technical Support</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision Cards Section -->
+    <section class="mission-vision section-padding bg-dark-gradient">
+        <div class="container">
+            <div class="about-cards-grid">
+                <!-- Mission Card -->
+                <div class="about-card glass-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-icon-wrapper bg-blue">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3 class="card-title">Our Mission</h3>
+                    <p class="card-text">
+                        To translate online complexity into absolute lead-generation clarity. We build conversion-optimized marketing funnels and high-speed web platforms that capture buyer intent, accelerate sales cycles, and build sustainable pipeline value.
+                    </p>
+                </div>
+                
+                <!-- Vision Card -->
+                <div class="about-card glass-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-icon-wrapper bg-cyan">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3 class="card-title">Our Vision</h3>
+                    <p class="card-text">
+                        To become a globally recognized growth-consulting leader, enabling SMEs and enterprises alike to integrate full-funnel marketing campaigns, transparent analytical dashboards, and modern reputation auditing tools easily.
+                    </p>
+                </div>
+                
+                <!-- Motto Card -->
+                <div class="about-card glass-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card-icon-wrapper bg-lime">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 class="card-title">Our Motto</h3>
+                    <p class="card-text">
+                        <strong>Innovate • Develop • Succeed</strong>. We consistently refine ad placements, build customized responsive sites, and measure real net margins so your campaigns scale alongside your business infrastructure.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Values Section -->
+    <section class="core-values section-padding">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <span class="section-subtitle">Our Beliefs</span>
+                <h2 class="section-title">Core Corporate Values</h2>
+                <div class="title-bar"></div>
+                <p class="section-description max-w-2xl mx-auto">
+                    The fundamental pillars that govern our daily marketing campaigns, client communications, and strategic decisions.
+                </p>
+            </div>
+            
+            <div class="values-grid">
+                <!-- Value 1 -->
+                <div class="value-card glass-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="value-icon"><i class="fas fa-chart-bar"></i></div>
+                    <h3 class="value-title">Data Over Guesses</h3>
+                    <p class="value-desc">We make no subjective guesses. Every ad campaign bid and keyword focus is backed by performance metrics.</p>
+                </div>
+                
+                <!-- Value 2 -->
+                <div class="value-card glass-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="value-icon"><i class="fas fa-user-friends"></i></div>
+                    <h3 class="value-title">Client Synergy</h3>
+                    <p class="value-desc">We operate as your dedicated internal department, aligning our success directly with your net business returns.</p>
+                </div>
+                
+                <!-- Value 3 -->
+                <div class="value-card glass-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="value-icon"><i class="fas fa-search-dollar"></i></div>
+                    <h3 class="value-title">Absolute Transparency</h3>
+                    <p class="value-desc">Access live click tracking dashboards. Check conversion spends and leads values without complex reporting.</p>
+                </div>
+                
+                <!-- Value 4 -->
+                <div class="value-card glass-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="value-icon"><i class="fas fa-lightbulb"></i></div>
+                    <h3 class="value-title">Constant Innovation</h3>
+                    <p class="value-desc">Digital algorithms evolve daily. We constantly upgrade GMB, SEO protocols, and remarketing loops to adapt.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Team Section -->
+    <section class="team-section section-padding bg-dark-gradient">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <span class="section-subtitle">The Experts</span>
+                <h2 class="section-title">Meet Our Strategic Leadership</h2>
+                <div class="title-bar"></div>
+                <p class="section-description max-w-2xl mx-auto">
+                    The creative and technical directors driving conversion-focused campaign frameworks.
+                </p>
+            </div>
+            
+            <div class="team-grid">
+                <!-- Member 1 -->
+                <div class="team-card glass-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="team-avatar"><i class="fas fa-user-tie"></i></div>
+                    <h3 class="team-name">Karthik Raja</h3>
+                    <span class="team-role">Creative Director & Founder</span>
+                    <p class="card-text" style="font-size: 0.85rem; margin-top: 15px; color: var(--text-gray);">
+                        Expert in brand visual guidelines, corporate storytelling, and social media outreach layouts.
+                    </p>
+                </div>
+                
+                <!-- Member 2 -->
+                <div class="team-card glass-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="team-avatar"><i class="fas fa-user-astronaut"></i></div>
+                    <h3 class="team-name">Priyanka Sen</h3>
+                    <span class="team-role">Head of Technical SEO & Dev</span>
+                    <p class="card-text" style="font-size: 0.85rem; margin-top: 15px; color: var(--text-gray);">
+                        Specialist in conversion rate optimization, Google Core Web Vitals, and technical crawls.
+                    </p>
+                </div>
+                
+                <!-- Member 3 -->
+                <div class="team-card glass-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="team-avatar"><i class="fas fa-user-shield"></i></div>
+                    <h3 class="team-name">Suresh Kumar</h3>
+                    <span class="team-role">Senior PPC Strategist</span>
+                    <p class="card-text" style="font-size: 0.85rem; margin-top: 15px; color: var(--text-gray);">
+                        Veteran managing Google Display campaigns, conversion tags tracking, and ad margins bidding.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Company Journey Section -->
+    <section class="journey-section section-padding">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <span class="section-subtitle">Our Journey</span>
+                <h2 class="section-title">Milestones of Tech Leaps</h2>
+                <div class="title-bar"></div>
+            </div>
+            
+            <div class="process-timeline" style="margin-top: 40px;">
+                <div class="timeline-line">
+                    <div class="timeline-progress" id="timelineProgress" style="height: 100%;"></div>
+                </div>
+                
+                <!-- Journey 1 -->
+                <div class="process-step" data-aos="fade-up">
+                    <div class="step-num-node"><i class="fas fa-flag"></i></div>
+                    <div class="step-content glass-card">
+                        <h3 class="step-title">The Foundation</h3>
+                        <p class="step-text">Launched as a Chennai-based consultancy focusing on SEO technical optimization and structural landing page designs.</p>
+                    </div>
+                </div>
+                
+                <!-- Journey 2 -->
+                <div class="process-step" data-aos="fade-up">
+                    <div class="step-num-node"><i class="fas fa-chart-line"></i></div>
+                    <div class="step-content glass-card">
+                        <h3 class="step-title">Full Funnel Integration</h3>
+                        <p class="step-text">Expanded services to incorporate Social Ads, automated lead qualification, and integrated CRM systems.</p>
+                    </div>
+                </div>
+                
+                <!-- Journey 3 -->
+                <div class="process-step" data-aos="fade-up">
+                    <div class="step-num-node"><i class="fas fa-award"></i></div>
+                    <div class="step-content glass-card">
+                        <h3 class="step-title">100+ Deliveries Landmark</h3>
+                        <p class="step-text">Achieved the major milestone of serving 50+ happy retained corporate clients, expanding operations globally.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-banner section-padding bg-dark-gradient text-center" style="border-top: 1px solid rgba(0, 217, 255, 0.08);">
+        <div class="container" data-aos="zoom-in">
+            <h2 class="section-title">Ready to Take Your Brand Higher?</h2>
+            <p class="section-description max-w-2xl mx-auto" style="margin-bottom: 30px;">
+                Connect with our strategic consultants to get an audit of your competitors and a customized digital roadmap.
+            </p>
+            <a href="contact.html" class="btn btn-primary">Get Free Proposal</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-top">
+            <div class="footer-col brand-col">
+                <a href="index.html" class="logo-brand">
+                    <img src="assets/images/logo.png" alt="LEE Tech Leap Solutions" class="footer-logo">
+                    <span class="brand-text">LEE TECH LEAP<span class="sub-brand">SOLUTIONS</span></span>
+                </a>
+                <p class="footer-desc">
+                    Accelerating your corporate potential with premium digital marketing architectures.
+                </p>
+                <div class="footer-motto">
+                    <span>Innovate</span> • <span>Develop</span> • <span>Succeed</span>
+                </div>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col links-col">
+                <h4 class="footer-title">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="index.html">About Us</a></li>
+                    <li><a href="services.html">Our Services</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col services-col">
+                <h4 class="footer-title">Services</h4>
+                <ul class="footer-links">
+                    <li><a href="seo.html">Search Engine Optimization</a></li>
+                    <li><a href="social-media-marketing.html">Social Media Marketing</a></li>
+                    <li><a href="google-ads.html">Google Ads & PPC</a></li>
+                    <li><a href="web-development.html">Website Development</a></li>
+                    <li><a href="lead-generation.html">Lead Generation Solutions</a></li>
+                    <li><a href="branding.html">Branding & Reputation</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col contact-col">
+                <h4 class="footer-title">Contact Info</h4>
+                <p class="footer-contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <a href="mailto:leetechleap@gmail.com">leetechleap@gmail.com</a>
+                </p>
+                <p class="footer-contact-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <a href="tel:9962002214">+91 9962002214</a>
+                </p>
+                <p class="footer-contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>431, Poonamallee High Road, Chennai - 600030</span>
+                </p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p class="copyright-text">&copy; 2026 LEE Tech Leap Solutions. All Rights Reserved. | Designed with <i class="fas fa-heart text-danger"></i> for Netlify.</p>
+                <p class="tagline-text">"Smart Solutions. Stronger Futures."</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    
+    <!-- Custom JS Script -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

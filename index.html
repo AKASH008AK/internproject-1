@@ -1,0 +1,952 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Theme Toggle Anti-Flash Script -->
+    <script>
+        (function() {
+            const savedTheme = localStorage.getItem("theme");
+            const systemTheme = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+            document.documentElement.setAttribute("data-theme", savedTheme || systemTheme);
+        })();
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LEE Tech Leap Solutions | Premium Digital Marketing Agency Chennai</title>
+    <meta name="description" content="LEE Tech Leap Solutions is a result-driven digital marketing agency in Chennai. We offer SEO, SEM, Social Media Marketing, PPC, Web Design, Branding, and Lead Generation solutions. Smart Solutions. Stronger Futures.">
+    <meta name="keywords" content="digital marketing agency, SEO services, social media marketing, PPC campaigns, website development, lead generation, branding Chennai, LEE Tech Leap Solutions">
+    
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="assets/images/logo.png" type="image/png">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- CSS Libraries -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css">
+    
+    <!-- Custom Style -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- Back to Top / Floating Buttons -->
+    <div class="floating-actions">
+        <a href="https://wa.me/919962002214" class="float-btn whatsapp" target="_blank" aria-label="Contact us on WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="tel:9962002214" class="float-btn call" aria-label="Call us now">
+            <i class="fas fa-phone-alt"></i>
+        </a>
+        <button id="backToTop" class="float-btn back-to-top" aria-label="Back to Top">
+            <i class="fas fa-arrow-up"></i>
+        </button>
+    </div>
+
+    <!-- Navigation Bar -->
+    <header class="navbar-header" id="navbar">
+        <div class="container navbar-container">
+            <a href="#home" class="logo-brand">
+                <img src="assets/images/logo.png" alt="LEE Tech Leap Solutions Logo" class="nav-logo">
+                <span class="brand-text">LEE TECH LEAP<span class="sub-brand">SOLUTIONS</span></span>
+            </a>
+            
+                        <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link active">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                    <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                    <li><a href="blog.html" class="nav-link">Blog</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="themeToggleBtn" class="theme-toggle-btn" aria-label="Toggle Theme">
+                    <i class="fas fa-moon dark-icon"></i>
+                    <i class="fas fa-sun light-icon"></i>
+                </button>
+                <a href="#contact" class="btn btn-outline nav-cta">Book Consultation</a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-bg-canvas">
+            <canvas id="heroParticles"></canvas>
+        </div>
+        <div class="container hero-container">
+            <div class="hero-content" data-aos="fade-right" data-aos-duration="1000">
+                <div class="badge">
+                    <span class="badge-dot"></span> Smart Solutions. Stronger Futures.
+                </div>
+                <h1 class="hero-title">
+                    Accelerate Your <br>
+                    <span class="text-gradient">Digital Growth</span>
+                </h1>
+                <p class="hero-subtitle">
+                    We help businesses generate quality leads, increase brand visibility, and achieve measurable growth through innovative, data-driven digital marketing strategies.
+                </p>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn btn-primary">Book Free Consultation</a>
+                    <a href="services.html" class="btn btn-secondary">Our Services <i class="fas fa-arrow-right icon-right"></i></a>
+                </div>
+            </div>
+            
+            <div class="hero-visual" data-aos="fade-left" data-aos-duration="1200">
+                <div class="illustration-wrapper">
+                    <!-- Premium Inline SVG Illustration representing Lead Gen, Growth & Web Development -->
+                    <svg viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg" class="hero-svg">
+                        <defs>
+                            <linearGradient id="blueCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#0099FF" />
+                                <stop offset="100%" stop-color="#00D9FF" />
+                            </linearGradient>
+                            <linearGradient id="cyanLime" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#00D9FF" />
+                                <stop offset="100%" stop-color="#9DFF00" />
+                            </linearGradient>
+                            <linearGradient id="glowGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="rgba(0, 153, 255, 0.4)" />
+                                <stop offset="100%" stop-color="rgba(157, 255, 0, 0.05)" />
+                            </linearGradient>
+                            <filter id="neonGlow" x="-20%" y="-20%" width="140%" height="140%">
+                                <feGaussianBlur stdDeviation="15" result="blur" />
+                                <feComposite in="SourceGraphic" in2="blur" operator="over" />
+                            </filter>
+                        </defs>
+                        <!-- Glow Circles -->
+                        <circle cx="250" cy="250" r="180" fill="url(#glowGrad)" filter="url(#neonGlow)"/>
+                        
+                        <!-- Connecting Grid & Tech Nodes -->
+                        <path d="M150 150 L250 100 L350 150 L350 350 L250 400 L150 350 Z" stroke="rgba(0, 217, 255, 0.2)" stroke-width="2" stroke-dasharray="5 5" />
+                        <path d="M150 150 L250 250 L350 150 M150 350 L250 250 L350 350 M250 100 L250 400" stroke="rgba(0, 217, 255, 0.15)" stroke-width="1.5" />
+                        
+                        <!-- Central Dashboard / Laptop Representation -->
+                        <rect x="120" y="180" width="260" height="170" rx="12" fill="#020B2D" stroke="url(#blueCyan)" stroke-width="3" filter="url(#neonGlow)"/>
+                        <rect x="135" y="195" width="230" height="120" rx="6" fill="#031145" />
+                        <rect x="120" y="350" width="260" height="12" rx="4" fill="url(#blueCyan)" />
+                        <rect x="220" y="354" width="60" height="4" rx="2" fill="#020B2D" />
+                        
+                        <!-- Dashboard UI Components -->
+                        <rect x="150" y="210" width="90" height="40" rx="4" fill="rgba(0, 153, 255, 0.15)" stroke="rgba(0, 153, 255, 0.3)" stroke-width="1" />
+                        <circle cx="165" cy="225" r="8" fill="url(#blueCyan)" />
+                        <rect x="180" y="222" width="50" height="6" rx="3" fill="#ffffff" opacity="0.8" />
+                        
+                        <rect x="260" y="210" width="90" height="40" rx="4" fill="rgba(157, 255, 0, 0.1)" stroke="rgba(157, 255, 0, 0.3)" stroke-width="1" />
+                        <!-- Bar chart elements inside dashboard -->
+                        <rect x="275" y="235" width="6" height="10" rx="1" fill="url(#cyanLime)" />
+                        <rect x="285" y="225" width="6" height="20" rx="1" fill="url(#cyanLime)" />
+                        <rect x="295" y="218" width="6" height="27" rx="1" fill="url(#cyanLime)" />
+                        <rect x="305" y="230" width="6" height="15" rx="1" fill="url(#cyanLime)" />
+                        
+                        <!-- Growth Line graph inside UI -->
+                        <path d="M150 290 Q 200 260 250 280 T 350 260" fill="none" stroke="url(#cyanLime)" stroke-width="3" stroke-linecap="round" />
+                        <circle cx="350" cy="260" r="5" fill="#9DFF00" />
+                        
+                        <!-- Floating Tech Nodes & Dots -->
+                        <circle cx="250" cy="100" r="10" fill="url(#cyanLime)" />
+                        <circle cx="150" cy="150" r="8" fill="url(#blueCyan)" />
+                        <circle cx="350" cy="150" r="8" fill="url(#blueCyan)" />
+                        <circle cx="150" cy="350" r="8" fill="url(#cyanLime)" />
+                        <circle cx="350" cy="350" r="8" fill="url(#cyanLime)" />
+                        
+                        <!-- Target Dart Board representing Lead Gen -->
+                        <g transform="translate(390, 140)">
+                            <circle cx="0" cy="0" r="35" fill="rgba(2, 11, 45, 0.8)" stroke="url(#blueCyan)" stroke-width="2" />
+                            <circle cx="0" cy="0" r="23" fill="none" stroke="rgba(0, 217, 255, 0.4)" stroke-dasharray="4 4" />
+                            <circle cx="0" cy="0" r="12" fill="url(#cyanLime)" />
+                            <path d="M-45 0 L-25 0 M45 0 L25 0 M0 -45 L0 -25 M0 45 L0 25" stroke="url(#blueCyan)" stroke-width="2" />
+                        </g>
+                        
+                        <!-- Rocket representation shooting up -->
+                        <g transform="translate(100, 290) rotate(-15)">
+                            <rect x="-10" y="-20" width="20" height="40" rx="10" fill="url(#cyanLime)" />
+                            <path d="M-10 0 L-18 20 L-10 20 Z" fill="#0099FF" />
+                            <path d="M10 0 L18 20 L10 20 Z" fill="#0099FF" />
+                            <polygon points="-5,20 5,20 0,32" fill="#00D9FF" />
+                        </g>
+                    </svg>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Stats Bar -->
+        <div class="hero-stats-wrapper">
+            <div class="container">
+                <div class="stats-grid">
+                    <div class="stat-item" data-aos="fade-up" data-aos-delay="100">
+                        <span class="stat-number" data-target="100">0</span><span class="stat-plus">+</span>
+                        <p class="stat-label">Projects Delivered</p>
+                    </div>
+                    <div class="stat-item" data-aos="fade-up" data-aos-delay="200">
+                        <span class="stat-number" data-target="50">0</span><span class="stat-plus">+</span>
+                        <p class="stat-label">Happy Clients</p>
+                    </div>
+                    <div class="stat-item" data-aos="fade-up" data-aos-delay="300">
+                        <span class="stat-number" data-target="95">0</span><span class="stat-plus">%</span>
+                        <p class="stat-label">Client Satisfaction</p>
+                    </div>
+                    <div class="stat-item" data-aos="fade-up" data-aos-delay="400">
+                        <span class="stat-number" data-target="24">0</span><span class="stat-plus">/7</span>
+                        <p class="stat-label">Support Available</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="about-section section-padding">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <span class="section-subtitle">Who We Are</span>
+                <h2 class="section-title">Empowering Brands With Digital Strategy</h2>
+                <div class="title-bar"></div>
+                <p class="section-description max-w-2xl mx-auto">
+                    LEE Tech Leap Solutions is a results-driven digital marketing company dedicated to helping businesses establish a strong online presence, generate quality leads, and achieve sustainable growth. We combine creativity, technology, and data-driven strategies to deliver impactful digital solutions.
+                </p>
+            </div>
+            
+            <div class="about-cards-grid">
+                <!-- About Card -->
+                <div class="about-card glass-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-icon-wrapper bg-blue">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3 class="card-title">Who We Are</h3>
+                    <p class="card-text">
+                        A team of passionate digital marketers, designers, and web developers working in synergy to leapfrog your brand over modern market challenges. We thrive on building strong online presence and customer engagement.
+                    </p>
+                </div>
+                
+                <!-- Mission Card -->
+                <div class="about-card glass-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-icon-wrapper bg-cyan">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3 class="card-title">Our Mission</h3>
+                    <p class="card-text">
+                        To translate complexity into clarity and leads. We build smart digital ecosystems that drive organic traffic, capture prospective customers, and scale business pipelines through tailored technology frameworks.
+                    </p>
+                </div>
+                
+                <!-- Vision Card -->
+                <div class="about-card glass-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card-icon-wrapper bg-lime">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3 class="card-title">Our Vision</h3>
+                    <p class="card-text">
+                        To become a global leader in growth consulting and full-funnel digital integration, enabling businesses of all sizes to realize their full market potential with cutting-edge tools and sustainable strategies.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="text-center" style="margin-top: 50px;" data-aos="fade-up">
+                <a href="about.html" class="btn btn-secondary">Learn More About Us <i class="fas fa-arrow-right icon-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section section-padding bg-dark-gradient">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <span class="section-subtitle">What We Do</span>
+                <h2 class="section-title">Our Specialized Digital Marketing Services</h2>
+                <div class="title-bar"></div>
+                <p class="section-description max-w-2xl mx-auto">
+                    We deliver customized, end-to-end growth options designed to fit your target market, maximize conversions, and generate high-yield ROI.
+                </p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- SEO -->
+                <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="50">
+                    <div class="service-icon"><i class="fas fa-search"></i></div>
+                    <h3 class="service-title">Search Engine Optimization (SEO)</h3>
+                    <p class="service-description-text">Boost organic rankings, drive targeted search traffic, and establish authority with modern technical and on-page SEO protocols.</p>
+                    <a href="seo.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <!-- SMM -->
+                <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="service-icon"><i class="fab fa-share-alt"></i></div>
+                    <h3 class="service-title">Social Media Marketing (SMM)</h3>
+                    <p class="service-description-text">Create active brand communities and engage potential leads across Facebook, Instagram, LinkedIn, and Twitter platforms.</p>
+                    <a href="social-media-marketing.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <!-- Google Ads -->
+                <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="150">
+                    <div class="service-icon"><i class="fab fa-google"></i></div>
+                    <h3 class="service-title">Google Ads & PPC Campaigns</h3>
+                    <p class="service-description-text">Generate optimized search, display, and video ads with structured bids designed to maximize click-to-lead transformations.</p>
+                    <a href="google-ads.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <!-- Web Dev -->
+                <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="service-icon"><i class="fas fa-code"></i></div>
+                    <h3 class="service-title">Website Design & Development</h3>
+                    <p class="service-description-text">Develop premium, high-speed, and conversion-optimized websites utilizing modern web standards and responsive styling.</p>
+                    <a href="web-development.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <!-- Lead Gen -->
+                <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="250">
+                    <div class="service-icon"><i class="fas fa-filter"></i></div>
+                    <h3 class="service-title">Lead Generation</h3>
+                    <p class="service-description-text">Deploy automated marketing pipelines, opt-ins, and high-converting landing pages built specifically to capture inquiries.</p>
+                    <a href="lead-generation.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+                
+                <!-- Branding -->
+                <div class="service-card glass-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="service-icon"><i class="fas fa-palette"></i></div>
+                    <h3 class="service-title">Branding & Reputation Management</h3>
+                    <p class="service-description-text">Design visual identity matrices, logotypes, color palettes, and curate favorable public relations outcomes for your corporate image.</p>
+                    <a href="branding.html" class="service-link">Learn More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+            
+            <div class="text-center" style="margin-top: 50px;" data-aos="fade-up">
+                <a href="services.html" class="btn btn-secondary">View All Services <i class="fas fa-arrow-right icon-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose-us section-padding">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <span class="section-subtitle">Our Advantages</span>
+                <h2 class="section-title">Why Partner With Us?</h2>
+                <div class="title-bar"></div>
+                <p class="section-description max-w-2xl mx-auto">
+                    We transcend standard marketing operations by prioritizing data alignment, performance metrics, and concrete financial outcomes.
+                </p>
+            </div>
+            
+            <div class="choose-grid">
+                <!-- 1. Data Driven -->
+                <div class="choose-card glass-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="choose-num">01</div>
+                    <h3 class="choose-title">Data-Driven Strategy</h3>
+                    <p class="choose-text">We make no guesses. Every action plan is formulated around real user metrics, traffic statistics, and market feasibility profiles.</p>
+                </div>
+                
+                <!-- 2. Expert Team -->
+                <div class="choose-card glass-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="choose-num">02</div>
+                    <h3 class="choose-title">Expert Team</h3>
+                    <p class="choose-text">Our certified strategists, developers, and writers are veterans who stay on top of daily updates in ad bidding and web algorithms.</p>
+                </div>
+                
+                <!-- 3. Customized Solutions -->
+                <div class="choose-card glass-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="choose-num">03</div>
+                    <h3 class="choose-title">Customized Solutions</h3>
+                    <p class="choose-text">We tailor digital frameworks to match your target audience instead of using cookie-cutter templates.</p>
+                </div>
+                
+                <!-- 4. Transparent Reporting -->
+                <div class="choose-card glass-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="choose-num">04</div>
+                    <h3 class="choose-title">Transparent Reporting</h3>
+                    <p class="choose-text">Access interactive dashboards. Check metrics, click values, conversion tracking, and campaign spends clearly.</p>
+                </div>
+                
+                <!-- 5. ROI Focused -->
+                <div class="choose-card glass-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="choose-num">05</div>
+                    <h3 class="choose-title">ROI Focused Campaigns</h3>
+                    <p class="choose-text">Our metrics are built around conversions, customer acquisition costs, and net margin outcomes, not vanity impressions.</p>
+                </div>
+                
+                <!-- 6. Continuous Support -->
+                <div class="choose-card glass-card" data-aos="fade-up" data-aos-delay="600">
+                    <div class="choose-num">06</div>
+                    <h3 class="choose-title">Continuous Support</h3>
+                    <p class="choose-text">Our channels are open. Get weekly progress updates, strategic check-ins, and proactive adjustments to handle market movements.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Our Process Section -->
+    <section class="process-section section-padding bg-dark-gradient">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <span class="section-subtitle">How We Work</span>
+                <h2 class="section-title">Our 5-Step Growth Timeline</h2>
+                <div class="title-bar"></div>
+                <p class="section-description max-w-2xl mx-auto">
+                    A structured, progressive roadmap designed to turn business inquiries into loyal brand advocates.
+                </p>
+            </div>
+            
+            <div class="process-timeline">
+                <div class="timeline-line">
+                    <div class="timeline-progress" id="timelineProgress"></div>
+                </div>
+                
+                <!-- Step 1 -->
+                <div class="process-step" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="step-num-node">1</div>
+                    <div class="step-content glass-card">
+                        <h3 class="step-title">Research & Audit</h3>
+                        <p class="step-text">We study competitor footprints, audit your structural web speed, analyze organic SEO keywords, and identify market opportunities.</p>
+                    </div>
+                </div>
+                
+                <!-- Step 2 -->
+                <div class="process-step" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="step-num-node">2</div>
+                    <div class="step-content glass-card">
+                        <h3 class="step-title">Custom Strategy</h3>
+                        <p class="step-text">We formulate customized PPC templates, ad design concepts, target keywords, and content plans scaled to your budget parameters.</p>
+                    </div>
+                </div>
+                
+                <!-- Step 3 -->
+                <div class="process-step" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="step-num-node">3</div>
+                    <div class="step-content glass-card">
+                        <h3 class="step-title">Flawless Execution</h3>
+                        <p class="step-text">We develop landing pages, deploy pixel trackers, launch targeted Google/social ads, and implement technical web improvements.</p>
+                    </div>
+                </div>
+                
+                <!-- Step 4 -->
+                <div class="process-step" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="step-num-node">4</div>
+                    <div class="step-content glass-card">
+                        <h3 class="step-title">Optimization</h3>
+                        <p class="step-text">We split-test headlines, refine negative search terms, adjust bidding ratios, and streamline UI patterns to lower acquisition costs.</p>
+                    </div>
+                </div>
+                
+                <!-- Step 5 -->
+                <div class="process-step" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="step-num-node">5</div>
+                    <div class="step-content glass-card">
+                        <h3 class="step-title">Sustainable Growth</h3>
+                        <p class="step-text">We expand budgets on top campaigns, introduce retention pathways, and generate detailed ROI dashboards to scale your results.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio-section section-padding">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <span class="section-subtitle">Our Work</span>
+                <h2 class="section-title">Case Studies & Success Stories</h2>
+                <div class="title-bar"></div>
+                <p class="section-description max-w-2xl mx-auto">
+                    Explore digital campaigns and websites that delivered high-converting outcomes for brands across multiple sectors.
+                </p>
+            </div>
+            
+            <!-- Category Tabs -->
+            <div class="portfolio-filter-tabs" data-aos="fade-up" data-aos-delay="100">
+                <button class="filter-tab active" data-filter="all">All Projects</button>
+                <button class="filter-tab" data-filter="seo">SEO</button>
+                <button class="filter-tab" data-filter="branding">Branding</button>
+                <button class="filter-tab" data-filter="advertising">Advertising</button>
+                <button class="filter-tab" data-filter="social">Social Media</button>
+                <button class="filter-tab" data-filter="web">Web Dev</button>
+            </div>
+            
+            <!-- Grid -->
+            <div class="portfolio-grid" id="portfolioGrid">
+                <!-- Project 1 (SEO) -->
+                <div class="portfolio-card glass-card" data-category="seo" data-aos="fade-up" data-aos-delay="50">
+                    <div class="portfolio-img-wrapper">
+                        <!-- Custom SVG Placeholder for premium graphics representation -->
+                        <svg viewBox="0 0 400 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="400" height="250" fill="#020B2D"/>
+                            <path d="M50 200 L120 150 L200 170 L280 100 L350 70" stroke="#0099FF" stroke-width="4" stroke-linecap="round"/>
+                            <circle cx="350" cy="70" r="8" fill="#9DFF00"/>
+                            <text x="30" y="50" fill="#ffffff" font-family="Outfit" font-size="18" font-weight="bold">SEO Growth Case Study</text>
+                            <text x="30" y="80" fill="#00D9FF" font-family="Plus Jakarta Sans" font-size="14">+140% Search Traffic</text>
+                        </svg>
+                    </div>
+                    <div class="portfolio-info">
+                        <span class="portfolio-cat">Search Engine Optimization</span>
+                        <h3 class="portfolio-title">E-Commerce Search Traffic Scaling</h3>
+                        <p class="portfolio-desc">Boosted search rankings for high-intent queries, leading to 140% traffic growth in 6 months.</p>
+                        <a href="portfolio.html" class="portfolio-link">Read Case Study <i class="fas fa-chevron-right"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Project 2 (Web Dev) -->
+                <div class="portfolio-card glass-card" data-category="web" data-aos="fade-up" data-aos-delay="100">
+                    <div class="portfolio-img-wrapper">
+                        <svg viewBox="0 0 400 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="400" height="250" fill="#020B2D"/>
+                            <rect x="80" y="60" width="240" height="130" rx="6" fill="#031145" stroke="#00D9FF" stroke-width="2"/>
+                            <circle cx="100" cy="75" r="4" fill="#ff4b4b"/>
+                            <circle cx="110" cy="75" r="4" fill="#ffb800"/>
+                            <circle cx="120" cy="75" r="4" fill="#00e575"/>
+                            <text x="140" y="130" fill="#ffffff" font-family="Outfit" font-size="18" font-weight="bold">Web Platform</text>
+                            <text x="140" y="155" fill="#9DFF00" font-family="Plus Jakarta Sans" font-size="14">3.2x Conversion Rate</text>
+                        </svg>
+                    </div>
+                    <div class="portfolio-info">
+                        <span class="portfolio-cat">Web Development</span>
+                        <h3 class="portfolio-title">Corporate Portal Redevelopment</h3>
+                        <p class="portfolio-desc">Created a custom WebApp featuring fast loading and conversion layouts that increased sign-ups by 3x.</p>
+                        <a href="portfolio.html" class="portfolio-link">Read Case Study <i class="fas fa-chevron-right"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Project 3 (Advertising) -->
+                <div class="portfolio-card glass-card" data-category="advertising" data-aos="fade-up" data-aos-delay="150">
+                    <div class="portfolio-img-wrapper">
+                        <svg viewBox="0 0 400 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="400" height="250" fill="#020B2D"/>
+                            <circle cx="200" cy="125" r="50" fill="none" stroke="#0099FF" stroke-width="3"/>
+                            <circle cx="200" cy="125" r="30" fill="none" stroke="#9DFF00" stroke-width="2"/>
+                            <line x1="200" y1="50" x2="200" y2="200" stroke="#00D9FF" stroke-dasharray="4 4"/>
+                            <text x="30" y="50" fill="#ffffff" font-family="Outfit" font-size="18" font-weight="bold">Google Ads ROI</text>
+                            <text x="30" y="80" fill="#9DFF00" font-family="Plus Jakarta Sans" font-size="14">5.8x Ad Spend Return</text>
+                        </svg>
+                    </div>
+                    <div class="portfolio-info">
+                        <span class="portfolio-cat">Advertising (PPC)</span>
+                        <h3 class="portfolio-title">Real Estate Lead Gen Campaign</h3>
+                        <p class="portfolio-desc">Optimized landing pages and ad spend allocation on Google Ads to lower price per acquisition by 45%.</p>
+                        <a href="portfolio.html" class="portfolio-link">Read Case Study <i class="fas fa-chevron-right"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Project 4 (Branding) -->
+                <div class="portfolio-card glass-card" data-category="branding" data-aos="fade-up" data-aos-delay="200">
+                    <div class="portfolio-img-wrapper">
+                        <svg viewBox="0 0 400 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="400" height="250" fill="#020B2D"/>
+                            <text x="130" y="120" fill="#ffffff" font-family="Outfit" font-size="36" font-weight="800">LOGO BRAND</text>
+                            <rect x="130" y="135" width="140" height="4" fill="#00D9FF" />
+                            <text x="30" y="50" fill="#0099FF" font-family="Plus Jakarta Sans" font-size="14">Brand Re-identity</text>
+                        </svg>
+                    </div>
+                    <div class="portfolio-info">
+                        <span class="portfolio-cat">Branding</span>
+                        <h3 class="portfolio-title">Fintech Brand Identity Matrix</h3>
+                        <p class="portfolio-desc">Redesigned design assets, logo, color schemas, and style books to represent financial credibility.</p>
+                        <a href="portfolio.html" class="portfolio-link">Read Case Study <i class="fas fa-chevron-right"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Project 5 (Social Media) -->
+                <div class="portfolio-card glass-card" data-category="social" data-aos="fade-up" data-aos-delay="250">
+                    <div class="portfolio-img-wrapper">
+                        <svg viewBox="0 0 400 250" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="400" height="250" fill="#020B2D"/>
+                            <path d="M80 180 C 130 100, 200 210, 270 120 C 310 170, 330 90, 360 80" fill="none" stroke="#9DFF00" stroke-width="4"/>
+                            <circle cx="360" cy="80" r="6" fill="#0099FF"/>
+                            <text x="30" y="50" fill="#ffffff" font-family="Outfit" font-size="18" font-weight="bold">Social Engagement</text>
+                            <text x="30" y="80" fill="#00D9FF" font-family="Plus Jakarta Sans" font-size="14">+300% Organic Reach</text>
+                        </svg>
+                    </div>
+                    <div class="portfolio-info">
+                        <span class="portfolio-cat">Social Media Marketing</span>
+                        <h3 class="portfolio-title">FMCG Social Launch Strategy</h3>
+                        <p class="portfolio-desc">Generated viral campaign guidelines and visual content to scale community follower reach.</p>
+                        <a href="portfolio.html" class="portfolio-link">Read Case Study <i class="fas fa-chevron-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials-section section-padding bg-dark-gradient">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <span class="section-subtitle">Client Reviews</span>
+                <h2 class="section-title">What Our Partners Say</h2>
+                <div class="title-bar"></div>
+                <p class="section-description max-w-2xl mx-auto">
+                    We form lasting business collaborations based on reliability, metrics, and consistent communication.
+                </p>
+            </div>
+            
+            <div class="testimonials-slider-container" data-aos="fade-up" data-aos-delay="200">
+                <div class="swiper testimonials-slider">
+                    <div class="swiper-wrapper">
+                        <!-- Review 1 -->
+                        <div class="swiper-slide">
+                            <div class="testimonial-card glass-card">
+                                <div class="quote-icon"><i class="fas fa-quote-right"></i></div>
+                                <div class="rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <p class="review-text">
+                                    "LEE Tech Leap Solutions helped us redesign our PPC bidding and technical web layout. Within 3 months, our client acquisition costs dropped by 40% while organic inquiries doubled. Their data-driven reporting is top-notch."
+                                </p>
+                                <div class="client-info">
+                                    <div class="client-avatar">
+                                        <i class="fas fa-user-circle"></i>
+                                    </div>
+                                    <div class="client-meta">
+                                        <h4 class="client-name">Karthik Raja</h4>
+                                        <span class="client-role">Founder, Apex Properties</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Review 2 -->
+                        <div class="swiper-slide">
+                            <div class="testimonial-card glass-card">
+                                <div class="quote-icon"><i class="fas fa-quote-right"></i></div>
+                                <div class="rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <p class="review-text">
+                                    "We engaged them for Search Engine Optimization. Their technical audit resolved code structures we didn't know were broken. We are now ranking on page 1 for keywords in Chennai."
+                                </p>
+                                <div class="client-info">
+                                    <div class="client-avatar">
+                                        <i class="fas fa-user-circle"></i>
+                                    </div>
+                                    <div class="client-meta">
+                                        <h4 class="client-name">Priyanka Sen</h4>
+                                        <span class="client-role">Marketing Director, MedLeap Group</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Review 3 -->
+                        <div class="swiper-slide">
+                            <div class="testimonial-card glass-card">
+                                <div class="quote-icon"><i class="fas fa-quote-right"></i></div>
+                                <div class="rating">
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                    <i class="fas fa-star"></i>
+                                </div>
+                                <p class="review-text">
+                                    "Their branding overhaul and lead-generation funnels transformed our consulting firm. They operate not just as a contractor, but as a strategic partner focused on actual bottom-line growth."
+                                </p>
+                                <div class="client-info">
+                                    <div class="client-avatar">
+                                        <i class="fas fa-user-circle"></i>
+                                    </div>
+                                    <div class="client-meta">
+                                        <h4 class="client-name">Suresh Kumar</h4>
+                                        <span class="client-role">CEO, SK Global Ventures</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Slider controls -->
+                    <div class="swiper-pagination"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Accordion Section -->
+    <section id="faq" class="faq-section section-padding">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <span class="section-subtitle">Got Questions?</span>
+                <h2 class="section-title">Frequently Asked Queries</h2>
+                <div class="title-bar"></div>
+                <p class="section-description max-w-2xl mx-auto">
+                    Here are answers to the most common questions regarding our digital marketing processes.
+                </p>
+            </div>
+            
+            <div class="faq-accordion-wrapper" data-aos="fade-up" data-aos-delay="200">
+                <!-- FAQ 1 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>How soon can we see results from SEO campaigns?</span>
+                        <span class="faq-icon-arrow"><i class="fas fa-chevron-down"></i></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>SEO is a long-term strategic investment. While minor technical crawl errors can show indexing shifts within 2 to 4 weeks, significant, sustainable ranking increases for competitive keywords generally take 3 to 6 months of persistent optimization.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ 2 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>What is the difference between SEO and PPC/Google Ads?</span>
+                        <span class="faq-icon-arrow"><i class="fas fa-chevron-down"></i></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>SEO focuses on obtaining organic, unpaid rankings in search listings by demonstrating authority and relevance. PPC (Pay-Per-Click) is instant paid advertising, placing your brand at the top of search queries immediately, where you pay only when a user clicks on your ad.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ 3 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Do you provide monthly progress updates?</span>
+                        <span class="faq-icon-arrow"><i class="fas fa-chevron-down"></i></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Yes. Transparency is our core value. We supply standard monthly dashboards detailing click values, conversion counts, organic progress tracking, and ad spend allocation comparisons, followed by a monthly strategy call.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ 4 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Can we customize which marketing channels to target?</span>
+                        <span class="faq-icon-arrow"><i class="fas fa-chevron-down"></i></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Absolutely. We conduct an audit first to find where your potential customer base spends their time. If your buyers are on LinkedIn, we prioritize B2B channels over Facebook, tailoring campaign scopes for maximum efficiency.</p>
+                    </div>
+                </div>
+                
+                <!-- FAQ 5 -->
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>How does EmailJS submit the contact form?</span>
+                        <span class="faq-icon-arrow"><i class="fas fa-chevron-down"></i></span>
+                    </button>
+                    <div class="faq-answer">
+                        <p>EmailJS is a front-end script utility that connects directly to transactional mail APIs. It passes the user data parameters from the form input directly to our verified company email at <strong>leetechleap@gmail.com</strong> securely without requiring a backend database server.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section section-padding bg-dark-gradient">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <span class="section-subtitle">Connect With Us</span>
+                <h2 class="section-title">Schedule A Free Consultation</h2>
+                <div class="title-bar"></div>
+                <p class="section-description max-w-2xl mx-auto">
+                    Fill out our inquiry sheet below, or contact us directly on WhatsApp/Call to start scaling your business pipeline today.
+                </p>
+            </div>
+            
+            <div class="contact-grid">
+                <!-- Info & Map Column -->
+                <div class="contact-info-col" data-aos="fade-right" data-aos-duration="1000">
+                    <div class="contact-cards-stack">
+                        <!-- Phone -->
+                        <div class="contact-info-card glass-card">
+                            <div class="contact-card-icon"><i class="fas fa-phone-alt"></i></div>
+                            <div class="contact-card-content">
+                                <span>Call Us Directly</span>
+                                <a href="tel:9962002214" class="contact-link">+91 9962002214</a>
+                            </div>
+                        </div>
+                        
+                        <!-- Email -->
+                        <div class="contact-info-card glass-card">
+                            <div class="contact-card-icon"><i class="fas fa-envelope"></i></div>
+                            <div class="contact-card-content">
+                                <span>Send Email</span>
+                                <a href="mailto:leetechleap@gmail.com" class="contact-link">leetechleap@gmail.com</a>
+                            </div>
+                        </div>
+                        
+                        <!-- Address -->
+                        <div class="contact-info-card glass-card">
+                            <div class="contact-card-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div class="contact-card-content">
+                                <span>Office Address</span>
+                                <p class="address-text">
+                                    431, Poonamallee High Road,<br>
+                                    Near Bilroth Hospital Signal, Aminjikarai,<br>
+                                    Chennai – 600030
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+
+                </div>
+                
+                <!-- Form Column -->
+                <div class="contact-form-col" data-aos="fade-left" data-aos-duration="1000">
+                    <div class="form-wrapper glass-card">
+                        <h3 class="form-title">Send An Inquiry</h3>
+                        <p class="form-subtitle">Provide details about your project to get a custom roadmap.</p>
+                        
+                        <form id="contactForm" class="contact-form">
+                            <!-- Name -->
+                            <div class="form-group">
+                                <label for="userName">Full Name *</label>
+                                <input type="text" id="userName" name="userName" required placeholder="John Doe">
+                            </div>
+                            
+                            <!-- Email & Phone Group -->
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="userEmail">Email Address *</label>
+                                    <input type="email" id="userEmail" name="userEmail" required placeholder="john@example.com">
+                                </div>
+                                <div class="form-group">
+                                    <label for="userPhone">Phone Number *</label>
+                                    <input type="tel" id="userPhone" name="userPhone" required placeholder="9962002214">
+                                </div>
+                            </div>
+                            
+                            <!-- Company Name & Service interested in -->
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="companyName">Company Name</label>
+                                    <input type="text" id="companyName" name="companyName" placeholder="Acme Corp">
+                                </div>
+                                <div class="form-group">
+                                    <label for="serviceInterest">Service Needed *</label>
+                                    <select id="serviceInterest" name="serviceInterest" required>
+                                        <option value="" disabled selected>Select a Service</option>
+                                        <option value="SEO">Search Engine Optimization (SEO)</option>
+                                        <option value="SMM">Social Media Marketing (SMM)</option>
+                                        <option value="SEM-PPC">Google Ads & PPC Campaigns</option>
+                                        <option value="WebDev">Website Design & Development</option>
+                                        <option value="LeadGen">Lead Generation Pipelines</option>
+                                        <option value="Branding">Branding & Reputation</option>
+                                        <option value="EmailMarketing">Email Outreach</option>
+                                        <option value="CustomAudit">Full Strategy Consultation</option>
+                                    </select>
+                                </div>
+                            </div>
+                            
+                            <!-- Message -->
+                            <div class="form-group">
+                                <label for="userMessage">Your Message *</label>
+                                <textarea id="userMessage" name="userMessage" rows="4" required placeholder="Briefly describe your marketing targets or web requirement..."></textarea>
+                            </div>
+                            
+                            <!-- Form Feedback & Submit -->
+                            <div class="form-feedback" id="formFeedback"></div>
+                            
+                            <button type="submit" class="btn btn-primary btn-block" id="submitBtn">
+                                <span class="btn-text">Submit Request</span>
+                                <span class="btn-loader hidden"><i class="fas fa-spinner fa-spin"></i> Sending...</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-top">
+            <div class="footer-col brand-col">
+                <a href="#home" class="logo-brand">
+                    <img src="assets/images/logo.png" alt="LEE Tech Leap Solutions" class="footer-logo">
+                    <span class="brand-text">LEE TECH LEAP<span class="sub-brand">SOLUTIONS</span></span>
+                </a>
+                <p class="footer-desc">
+                    Accelerating your corporate potential with premium digital marketing architectures.
+                </p>
+                <div class="footer-motto">
+                    <span>Innovate</span> • <span>Develop</span> • <span>Succeed</span>
+                </div>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col links-col">
+                <h4 class="footer-title">Quick Links</h4>
+                <ul class="nav-list">
+                </ul>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Our Services</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col services-col">
+                <h4 class="footer-title">Services</h4>
+                <ul class="footer-links">
+                    <li><a href="seo.html">Search Engine Optimization</a></li>
+                    <li><a href="social-media-marketing.html">Social Media Marketing</a></li>
+                    <li><a href="google-ads.html">Google Ads & PPC</a></li>
+                    <li><a href="web-development.html">Website Development</a></li>
+                    <li><a href="lead-generation.html">Lead Generation Solutions</a></li>
+                    <li><a href="branding.html">Branding & Reputation</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col contact-col">
+                <h4 class="footer-title">Contact Info</h4>
+                <p class="footer-contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <a href="mailto:leetechleap@gmail.com">leetechleap@gmail.com</a>
+                </p>
+                <p class="footer-contact-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <a href="tel:9962002214">+91 9962002214</a>
+                </p>
+                <p class="footer-contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>431, Poonamallee High Road, Chennai - 600030</span>
+                </p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p class="copyright-text">&copy; 2026 LEE Tech Leap Solutions. All Rights Reserved. | Designed with <i class="fas fa-heart text-danger"></i> for Netlify.</p>
+                <p class="tagline-text">"Smart Solutions. Stronger Futures."</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    
+    <!-- Custom JS Script -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

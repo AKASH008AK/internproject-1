@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Theme Toggle Anti-Flash Script -->
+    <script>
+        (function() {
+            const savedTheme = localStorage.getItem("theme");
+            const systemTheme = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+            document.documentElement.setAttribute("data-theme", savedTheme || systemTheme);
+        })();
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testimonials & Reviews | LEE Tech Leap Solutions</title>
+    <meta name="description" content="Read reviews and testimonials from our corporate partners, property developers, healthcare groups, and startups who scaled their organic results.">
+    
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="assets/images/logo.png" type="image/png">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- CSS Libraries -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    
+    <!-- Custom Style -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+    <!-- Back to Top / Floating Buttons -->
+    <div class="floating-actions">
+        <a href="https://wa.me/919962002214" class="float-btn whatsapp" target="_blank" aria-label="Contact us on WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+        <a href="tel:9962002214" class="float-btn call" aria-label="Call us now">
+            <i class="fas fa-phone-alt"></i>
+        </a>
+        <button id="backToTop" class="float-btn back-to-top" aria-label="Back to Top">
+            <i class="fas fa-arrow-up"></i>
+        </button>
+    </div>
+
+    <!-- Navigation Bar -->
+    <header class="navbar-header" id="navbar">
+        <div class="container navbar-container">
+            <a href="index.html" class="logo-brand">
+                <img src="assets/images/logo.png" alt="LEE Tech Leap Solutions Logo" class="nav-logo">
+                <span class="brand-text">LEE TECH LEAP<span class="sub-brand">SOLUTIONS</span></span>
+            </a>
+            
+                        <nav class="nav-menu" id="navMenu">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                    <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                    <li><a href="blog.html" class="nav-link">Blog</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="nav-actions">
+                <button id="themeToggleBtn" class="theme-toggle-btn" aria-label="Toggle Theme">
+                    <i class="fas fa-moon dark-icon"></i>
+                    <i class="fas fa-sun light-icon"></i>
+                </button>
+                <a href="contact.html" class="btn btn-outline nav-cta">Book Consultation</a>
+                <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Partner Testimonials</h1>
+            <div class="breadcrumbs">
+                <a href="index.html">Home</a>
+                <span class="separator">/</span>
+                <span class="current">Testimonials</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Grid Section -->
+    <section class="testimonials-hub section-padding">
+        <div class="container">
+            <div class="section-header text-center" data-aos="fade-up">
+                <span class="section-subtitle">Reviews</span>
+                <h2 class="section-title">Client Success Stories</h2>
+                <div class="title-bar"></div>
+                <p class="section-description max-w-2xl mx-auto">
+                    We form lasting business collaborations based on reliability, metrics, and consistent communication.
+                </p>
+            </div>
+            
+            <div class="blog-grid" style="grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 30px; margin-top: 50px;">
+                
+                <!-- Review 1 -->
+                <div class="testimonial-card glass-card" data-aos="fade-up" data-aos-delay="50">
+                    <div class="quote-icon"><i class="fas fa-quote-right"></i></div>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text" style="color: var(--text-indigo); font-size: 0.95rem; margin-bottom: 25px; line-height: 1.6;">
+                        "LEE Tech Leap Solutions helped us redesign our PPC bidding and technical web layout. Within 3 months, our client acquisition costs dropped by 40% while organic inquiries doubled. Their data-driven reporting is top-notch."
+                    </p>
+                    <div class="client-info" style="display: flex; align-items: center; gap: 15px;">
+                        <div class="client-avatar" style="font-size: 2.2rem; color: var(--secondary-cyan);"><i class="fas fa-user-circle"></i></div>
+                        <div class="client-meta">
+                            <h4 class="client-name" style="font-size: 1.05rem; font-weight: 700;">Karthik Raja</h4>
+                            <span class="client-role" style="font-size: 0.8rem; color: var(--accent-lime);">Founder, Apex Properties</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="testimonial-card glass-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="quote-icon"><i class="fas fa-quote-right"></i></div>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text" style="color: var(--text-indigo); font-size: 0.95rem; margin-bottom: 25px; line-height: 1.6;">
+                        "We engaged them for Search Engine Optimization. Their technical audit resolved code structures we didn't know were broken. We are now ranking on page 1 for keywords in Chennai."
+                    </p>
+                    <div class="client-info" style="display: flex; align-items: center; gap: 15px;">
+                        <div class="client-avatar" style="font-size: 2.2rem; color: var(--secondary-cyan);"><i class="fas fa-user-circle"></i></div>
+                        <div class="client-meta">
+                            <h4 class="client-name" style="font-size: 1.05rem; font-weight: 700;">Priyanka Sen</h4>
+                            <span class="client-role" style="font-size: 0.8rem; color: var(--accent-lime);">Marketing Director, MedLeap Group</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 3 -->
+                <div class="testimonial-card glass-card" data-aos="fade-up" data-aos-delay="150">
+                    <div class="quote-icon"><i class="fas fa-quote-right"></i></div>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text" style="color: var(--text-indigo); font-size: 0.95rem; margin-bottom: 25px; line-height: 1.6;">
+                        "Their branding overhaul and lead-generation funnels transformed our consulting firm. They operate not just as a contractor, but as a strategic partner focused on actual bottom-line growth."
+                    </p>
+                    <div class="client-info" style="display: flex; align-items: center; gap: 15px;">
+                        <div class="client-avatar" style="font-size: 2.2rem; color: var(--secondary-cyan);"><i class="fas fa-user-circle"></i></div>
+                        <div class="client-meta">
+                            <h4 class="client-name" style="font-size: 1.05rem; font-weight: 700;">Suresh Kumar</h4>
+                            <span class="client-role" style="font-size: 0.8rem; color: var(--accent-lime);">CEO, SK Global Ventures</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 4 -->
+                <div class="testimonial-card glass-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="quote-icon"><i class="fas fa-quote-right"></i></div>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text" style="color: var(--text-indigo); font-size: 0.95rem; margin-bottom: 25px; line-height: 1.6;">
+                        "As a B2B SaaS startup, generating high-quality demos was hard. They designed targeted lead funnels that brought us 15+ corporate qualified meeting requests in our first month."
+                    </p>
+                    <div class="client-info" style="display: flex; align-items: center; gap: 15px;">
+                        <div class="client-avatar" style="font-size: 2.2rem; color: var(--secondary-cyan);"><i class="fas fa-user-circle"></i></div>
+                        <div class="client-meta">
+                            <h4 class="client-name" style="font-size: 1.05rem; font-weight: 700;">Vikram Malhotra</h4>
+                            <span class="client-role" style="font-size: 0.8rem; color: var(--accent-lime);">Co-Founder, LeadFlow Tech</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 5 -->
+                <div class="testimonial-card glass-card" data-aos="fade-up" data-aos-delay="250">
+                    <div class="quote-icon"><i class="fas fa-quote-right"></i></div>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text" style="color: var(--text-indigo); font-size: 0.95rem; margin-bottom: 25px; line-height: 1.6;">
+                        "The website they designed for our consulting company is amazingly fast and mobile-responsive. Clients regularly tell us how professional our online image is. Excellent support!"
+                    </p>
+                    <div class="client-info" style="display: flex; align-items: center; gap: 15px;">
+                        <div class="client-avatar" style="font-size: 2.2rem; color: var(--secondary-cyan);"><i class="fas fa-user-circle"></i></div>
+                        <div class="client-meta">
+                            <h4 class="client-name" style="font-size: 1.05rem; font-weight: 700;">Aditi Sharma</h4>
+                            <span class="client-role" style="font-size: 0.8rem; color: var(--accent-lime);">Managing Partner, Sharma & Associates</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 6 -->
+                <div class="testimonial-card glass-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="quote-icon"><i class="fas fa-quote-right"></i></div>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="review-text" style="color: var(--text-indigo); font-size: 0.95rem; margin-bottom: 25px; line-height: 1.6;">
+                        "Their social media marketing calendars and Reels editing doubled our organic reach on Instagram. Our customer community is active, and direct message sales have grown significantly."
+                    </p>
+                    <div class="client-info" style="display: flex; align-items: center; gap: 15px;">
+                        <div class="client-avatar" style="font-size: 2.2rem; color: var(--secondary-cyan);"><i class="fas fa-user-circle"></i></div>
+                        <div class="client-meta">
+                            <h4 class="client-name" style="font-size: 1.05rem; font-weight: 700;">Neha Reddy</h4>
+                            <span class="client-role" style="font-size: 0.8rem; color: var(--accent-lime);">Creative Director, Aura Retail</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact CTA Section -->
+    <section class="cta-banner section-padding bg-dark-gradient text-center" style="border-top: 1px solid rgba(0, 217, 255, 0.08);">
+        <div class="container" data-aos="zoom-in">
+            <h2 class="section-title">Ready to Experience Measurable Growth?</h2>
+            <p class="section-description max-w-2xl mx-auto" style="margin-bottom: 30px;">
+                Connect with our marketing consultants to build a data-driven proposal for your target market.
+            </p>
+            <a href="contact.html" class="btn btn-primary">Schedule Consultation Call</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-top">
+            <div class="footer-col brand-col">
+                <a href="index.html" class="logo-brand">
+                    <img src="assets/images/logo.png" alt="LEE Tech Leap Solutions" class="footer-logo">
+                    <span class="brand-text">LEE TECH LEAP<span class="sub-brand">SOLUTIONS</span></span>
+                </a>
+                <p class="footer-desc">
+                    Accelerating your corporate potential with premium digital marketing architectures.
+                </p>
+                <div class="footer-motto">
+                    <span>Innovate</span> • <span>Develop</span> • <span>Succeed</span>
+                </div>
+                <div class="social-links">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col links-col">
+                <h4 class="footer-title">Quick Links</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Our Services</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="portfolio.html">Portfolio</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col services-col">
+                <h4 class="footer-title">Services</h4>
+                <ul class="footer-links">
+                    <li><a href="seo.html">Search Engine Optimization</a></li>
+                    <li><a href="social-media-marketing.html">Social Media Marketing</a></li>
+                    <li><a href="google-ads.html">Google Ads & PPC</a></li>
+                    <li><a href="web-development.html">Website Development</a></li>
+                    <li><a href="lead-generation.html">Lead Generation Solutions</a></li>
+                    <li><a href="branding.html">Branding & Reputation</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col contact-col">
+                <h4 class="footer-title">Contact Info</h4>
+                <p class="footer-contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <a href="mailto:leetechleap@gmail.com">leetechleap@gmail.com</a>
+                </p>
+                <p class="footer-contact-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <a href="tel:9962002214">+91 9962002214</a>
+                </p>
+                <p class="footer-contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>431, Poonamallee High Road, Chennai - 600030</span>
+                </p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container footer-bottom-container">
+                <p class="copyright-text">&copy; 2026 LEE Tech Leap Solutions. All Rights Reserved. | Designed with <i class="fas fa-heart text-danger"></i> for Netlify.</p>
+                <p class="tagline-text">"Smart Solutions. Stronger Futures."</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    
+    <!-- Custom JS Scripts -->
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
